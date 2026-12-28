@@ -3,6 +3,18 @@ nav:
   - Home: index.md
   - AGL Overview:
       - organization/index.md
+  - Introduction:
+      - introduction/index.md
+  - Vehicle Controller:
+      - vehicle-controller/index.md
+      - Distributed System:
+          - vehicle-controller/distributed/index.md
+      - Small Integrated System:
+          - vehicle-controller/small-integrated/index.md
+      - Large Integrated System:
+          - vehicle-controller/large-integrated/index.md
+  - Vehicle Data Processing:
+      - vehicle-data/index.md
   - Guides:
       - guides/index.md
       - Local preview:
@@ -22,6 +34,20 @@ headings:
     - "## What is Automotive Grade Linux?"
     - "## Participate"
     - "## Platforms"
+  introduction/index.md:
+    - "# Introduction"
+    - "## Vehicle EE architectures"
+    - "## Vehicle Data Processing"
+  vehicle-controller/index.md:
+    - "# Base platform for Vehicle Controller"
+  vehicle-controller/distributed/index.md:
+    - "# Distributed system"
+  vehicle-controller/small-integrated/index.md:
+    - "# Small-scale integrated system"
+  vehicle-controller/large-integrated/index.md:
+    - "# Large-scale integrated system"
+  vehicle-data/index.md:
+    - "# Base platform for Vehicle Data Processing"
   guides/index.md:
     - "# Guides"
   guides/local-preview/index.md:

@@ -1,0 +1,116 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-labelledby="title description">
+  <title id="title">Central and zonal architecture</title>
+  <desc id="description">A central computer hosts consolidated workloads. The vehicle backbone links it to front-left, front-right and rear zone controllers. Each zone connects nearby sensors and actuators, illustrated by cameras, headlamps, a parking sensor and a tailgate lock.</desc>
+  <metadata>Function icons adapted from Font Awesome Free 7.1.0 by Fonticons, Inc. Copyright 2025 Fonticons, Inc. https://fontawesome.com/ — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — microchip, network-wired, camera, lightbulb, wave-square, lock resized and recolored.</metadata>
+  <defs>
+    <radialGradient id="back">
+      <stop stop-color="#204761"/><stop offset="1" stop-color="#081626"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#8abed6" opacity=".12" fill="none"/>
+    </pattern>
+    <linearGradient id="paint" x2="1" y2="0">
+      <stop stop-color="#44657b"/><stop offset=".07" stop-color="#daeffa"/>
+      <stop offset=".15" stop-color="#78a1b8"/><stop offset=".32" stop-color="#dae9ed"/>
+      <stop offset=".62" stop-color="#a7c6d6"/><stop offset=".86" stop-color="#648aa3"/>
+      <stop offset=".93" stop-color="#c0e2f1"/><stop offset="1" stop-color="#345267"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".35" y2="1">
+      <stop stop-color="#416b85"/><stop offset=".48" stop-color="#172c40"/><stop offset="1" stop-color="#051220"/>
+    </linearGradient>
+    <linearGradient id="metal" x2=".35" y2="1">
+      <stop stop-color="#e5f5ff"/><stop offset=".35" stop-color="#8ca7b9"/><stop offset=".6" stop-color="#496176"/><stop offset="1" stop-color="#c3d6e0"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#365269"/><stop offset="1" stop-color="#101e31"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <g id="flank">
+      <path d="M-112 170L-120 119Q-113 100-92 101L-61 112L-75 135Z" fill="url(#paint)" stroke="#122a3c" stroke-width="3"/>
+      <path d="M-118 200L-155 186Q-172 186-172 204L-170 218L-117 220Z" fill="url(#paint)" stroke="#0b2030" stroke-width="4"/>
+      <path d="M-119 196L-145 192L-165 204L-131 206Z" fill="#eefaff"/>
+      <path d="M-115 187L-93 228L-89 413L-111 446Q-128 310-115 187Z" fill="url(#glass)" stroke="#152b3a" stroke-width="4"/>
+      <path d="M-116 310L-90 316" stroke="#07111e" stroke-width="12"/>
+      <path d="M-120 170L-132 222V401L-117 473M-137 310H-122M-130 411L-100 433" stroke="#345066" fill="none" stroke-width="2"/>
+      <path d="M-133 246V275M-133 340V369" stroke="#e1f4ff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-129 67Q-115 24-73 18L-84 42L-116 77Z" fill="#143146" stroke="#182d3e" stroke-width="3"/>
+      <path d="M-124 57Q-110 33-83 25L-98 40L-119 65Z" fill="#e5ffff" stroke="#91dbff" stroke-width="4"/>
+      <path d="M-119 536L-107 572L-62 590L-76 560Z" fill="#861e38" stroke="#3f243d" stroke-width="4"/>
+      <path d="M-113 547L-99 566L-76 577" stroke="#ff6977" stroke-width="6" fill="none"/>
+      <path d="M-108 86L-76 65L-82 155M-105 485L-78 539" fill="none" stroke="#4f7186" stroke-width="2"/>
+    </g>
+    <g id="car">
+      <rect x="-151" y="66" width="302" height="482" rx="70" fill="#020b15" filter="url(#glow)"/>
+      <path d="M-139 102V500Q-135 583-83 597Q0 615 83 597Q135 583 139 500V102Q139 34 90 14Q0-10-90 14Q-139 34-139 102Z" fill="url(#paint)" stroke="#cceaff" stroke-width="2"/>
+      <path d="M-81 153Q0 125 81 153L103 211Q0 185-103 211Z" fill="url(#glass)" stroke="#173349" stroke-width="5"/>
+      <path d="M-75 157Q0 134 75 157L83 173Q0 151-83 173Z" fill="#8bb6d0" opacity=".32"/>
+      <path d="M-86 219Q0 197 86 219V417Q0 443-86 417Z" fill="url(#paint)" stroke="#436479" stroke-width="2"/>
+      <path d="M-72 230Q0 210 72 230V397Q0 419-72 397Z" fill="url(#glass)" stroke="#172e43" stroke-width="4"/>
+      <path d="M-72 309H72" stroke="#0d273b" stroke-width="6"/>
+      <path d="M-98 445Q0 471 98 445L79 519Q0 536-79 519Z" fill="url(#glass)" stroke="#173349" stroke-width="4"/>
+      <path d="M-105 538Q0 559 105 538M-62 575Q0 587 62 575M-71 16Q0 6 71 16" stroke="#47667e" stroke-width="3" fill="none"/>
+      <use xlink:href="#flank"/><use xlink:href="#flank" transform="scale(-1 1)"/>
+    </g>
+    <g id="ecu">
+      <rect x="-65" y="-53" width="130" height="117" rx="13" fill="#000a16" opacity=".8" filter="url(#glow)"/>
+      <rect x="-62" y="-56" width="124" height="117" rx="12" fill="url(#edge)" stroke="#648092" stroke-width="2"/>
+      <rect x="-62" y="-61" width="124" height="108" rx="11" fill="url(#metal)" stroke="#d3e8f2" stroke-width="2"/>
+      <path d="M-54-37H54M-54-31H54M-54 23H54M-54 29H54" stroke="#192f44" opacity=".7" stroke-width="3"/>
+      <rect x="-46" y="-46" width="92" height="80" rx="8" fill="url(#edge)" stroke="#101e30" stroke-width="3"/>
+      <path d="M-53-53h4m98 0h4M-53 39h4m98 0h4" stroke="#23384d" stroke-width="5" stroke-linecap="round"/>
+      <rect x="-39" y="49" width="78" height="18" rx="3" fill="#0a1622" stroke="#728da2" stroke-width="2"/>
+      <path d="M-30 53v9m10-9v9m10-9v9m10-9v9m10-9v9m10-9v9m10-9v9" stroke="#d6ae64" stroke-width="4"/>
+      <path d="M-35 38H35" stroke="#76f7e2" stroke-width="3"/>
+    </g>
+    <!-- Font Awesome Free 7.1.0 by @fontawesome, Copyright 2025 Fonticons, Inc. CC BY 4.0. -->
+    <path id="microchip" d="M176 24c0-13.3-10.7-24-24-24s-24 10.7-24 24v40c-35.3 0-64 28.7-64 64H24c-13.3 0-24 10.7-24 24s10.7 24 24 24h40v56H24c-13.3 0-24 10.7-24 24s10.7 24 24 24h40v56H24c-13.3 0-24 10.7-24 24s10.7 24 24 24h40c0 35.3 28.7 64 64 64v40c0 13.3 10.7 24 24 24s24-10.7 24-24v-40h56v40c0 13.3 10.7 24 24 24s24-10.7 24-24v-40h56v40c0 13.3 10.7 24 24 24s24-10.7 24-24v-40c35.3 0 64-28.7 64-64h40c13.3 0 24-10.7 24-24s-10.7-24-24-24h-40v-56h40c13.3 0 24-10.7 24-24s-10.7-24-24-24h-40v-56h40c13.3 0 24-10.7 24-24s-10.7-24-24-24h-40c0-35.3-28.7-64-64-64V24c0-13.3-10.7-24-24-24s-24 10.7-24 24v40h-56V24c0-13.3-10.7-24-24-24s-24 10.7-24 24v40h-56zm-16 104h192c17.7 0 32 14.3 32 32v192c0 17.7-14.3 32-32 32H160c-17.7 0-32-14.3-32-32V160c0-17.7 14.3-32 32-32m16 48v160h160V176z"/>
+    <path id="network-wired" d="M248 88h80v48h-80zm-8-56c-26.5 0-48 21.5-48 48v64c0 26.5 21.5 48 48 48h16v32H32c-17.7 0-32 14.3-32 32s14.3 32 32 32h96v32h-16c-26.5 0-48 21.5-48 48v64c0 26.5 21.5 48 48 48h96c26.5 0 48-21.5 48-48v-64c0-26.5-21.5-48-48-48h-16v-32h192v32h-16c-26.5 0-48 21.5-48 48v64c0 26.5 21.5 48 48 48h96c26.5 0 48-21.5 48-48v-64c0-26.5-21.5-48-48-48h-16v-32h96c17.7 0 32-14.3 32-32s-14.3-32-32-32H320v-32h16c26.5 0 48-21.5 48-48V80c0-26.5-21.5-48-48-48zm208 344h8v48h-80v-48zm-256 0h8v48h-80v-48z"/>
+    <path id="camera" d="M149.1 64.8 138.7 96H64c-35.3 0-64 28.7-64 64v256c0 35.3 28.7 64 64 64h384c35.3 0 64-28.7 64-64V160c0-35.3-28.7-64-64-64h-74.7l-10.4-31.2C356.4 45.2 338.1 32 317.4 32H194.6c-20.7 0-39 13.2-45.5 32.8M256 192a96 96 0 1 1 0 192 96 96 0 1 1 0-192"/>
+    <path id="lightbulb" d="M292.9 384c7.3-22.3 21.9-42.5 38.4-59.9C364 289.7 384 243.2 384 192 384 86 298 0 192 0S0 86 0 192c0 51.2 20 97.7 52.7 132.1 16.5 17.4 31.2 37.6 38.4 59.9h201.7zm-4.9 48H96v16c0 44.2 35.8 80 80 80h32c44.2 0 80-35.8 80-80zM184 112c-39.8 0-72 32.2-72 72 0 13.3-10.7 24-24 24s-24-10.7-24-24c0-66.3 53.7-120 120-120 13.3 0 24 10.7 24 24s-10.7 24-24 24"/>
+    <path id="wave-square" d="M64 96c0-17.7 14.3-32 32-32h160c17.7 0 32 14.3 32 32v288h96V256c0-17.7 14.3-32 32-32h64c17.7 0 32 14.3 32 32s-14.3 32-32 32h-32v128c0 17.7-14.3 32-32 32H256c-17.7 0-32-14.3-32-32V128h-96v128c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32s14.3-32 32-32h32z"/>
+    <path id="lock" d="M128 96v64h128V96c0-35.3-28.7-64-64-64s-64 28.7-64 64m-64 64V96c0-70.7 57.3-128 128-128S320 25.3 320 96v64c35.3 0 64 28.7 64 64v224c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V224c0-35.3 28.7-64 64-64"/>
+  </defs>
+  <rect width="1200" height="750" rx="22" fill="url(#back)"/>
+  <rect width="1200" height="750" rx="22" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <use xlink:href="#car" transform="translate(710 53)"/>
+    <path d="M283 497H710M710 174V578M520 174H900" stroke="#061b2c" stroke-width="12"/><path d="M283 497H710M710 174V578M520 174H900" stroke="#5effed" stroke-width="12" filter="url(#glow)"/><path d="M283 497H710M710 174V578M520 174H900" stroke="#5effed" stroke-width="5"/>
+    <circle cx="710" cy="174" r="9" fill="#07182a" stroke="#5effed" stroke-width="4"/>
+    <circle cx="710" cy="497" r="9" fill="#07182a" stroke="#5effed" stroke-width="4"/>
+    <rect x="37" y="410" width="246" height="174" rx="17" fill="url(#metal)" stroke="#e2f4ff" stroke-width="3"/>
+    <rect x="50" y="423" width="220" height="148" rx="10" fill="url(#edge)" stroke="#112434" stroke-width="3"/>
+    <path d="M60 434H260M60 442H260M60 552H260M60 560H260" stroke="#64859b" stroke-width="3"/>
+    <use xlink:href="#microchip" fill="#5effed" transform="translate(115.00 452.00) scale(0.175781)"/>
+    <text x="160" y="363" text-anchor="middle" font-size="30" fill="#f4fbff">Central computing</text>
+    <text x="160" y="393" text-anchor="middle" font-size="23" fill="#b9d5e7">Consolidated workloads</text>
+    <text x="400" y="470" text-anchor="middle" font-size="23" fill="#5effed">Vehicle backbone</text>
+    <path d="M520 174H310V104M310 174V252" stroke="#061b2c" stroke-width="12"/><path d="M520 174H310V104M310 174V252" stroke="#80d5ff" stroke-width="5"/>
+    <circle cx="310" cy="174" r="9" fill="#07182a" stroke="#80d5ff" stroke-width="4"/>
+    <text x="520" y="43" text-anchor="middle" font-size="28" fill="#80d5ff">Front-left zone</text>
+    <text x="520" y="75" text-anchor="middle" font-size="24" fill="#f4fbff">controller</text>
+    <g transform="translate(520 174) scale(0.94)"><use xlink:href="#ecu"/><path d="M-35 38H35" stroke="#80d5ff" stroke-width="4"/></g><use xlink:href="#network-wired" fill="#80d5ff" transform="translate(495.56 146.64) scale(0.084861)"/>
+    <circle cx="310" cy="104" r="45" fill="url(#edge)" stroke="#80d5ff" stroke-width="3"/><use xlink:href="#camera" fill="#e5fbff" transform="translate(286.50 80.50) scale(0.091797)"/>
+    <text x="310" y="46" text-anchor="middle" font-size="24" fill="#f4fbff">Camera</text>
+    <circle cx="310" cy="252" r="45" fill="url(#edge)" stroke="#80d5ff" stroke-width="3"/><use xlink:href="#lightbulb" fill="#e5fbff" transform="translate(292.38 228.50) scale(0.091797)"/>
+    <text x="310" y="329" text-anchor="middle" font-size="24" fill="#f4fbff">Headlamp</text>
+    <path d="M900 174H1110V104M1110 174V252" stroke="#061b2c" stroke-width="12"/><path d="M900 174H1110V104M1110 174V252" stroke="#ffc776" stroke-width="5"/>
+    <circle cx="1110" cy="174" r="9" fill="#07182a" stroke="#ffc776" stroke-width="4"/>
+    <text x="900" y="43" text-anchor="middle" font-size="28" fill="#ffc776">Front-right zone</text>
+    <text x="900" y="75" text-anchor="middle" font-size="24" fill="#f4fbff">controller</text>
+    <g transform="translate(900 174) scale(0.94)"><use xlink:href="#ecu"/><path d="M-35 38H35" stroke="#ffc776" stroke-width="4"/></g><use xlink:href="#network-wired" fill="#ffc776" transform="translate(875.56 146.64) scale(0.084861)"/>
+    <circle cx="1110" cy="104" r="45" fill="url(#edge)" stroke="#ffc776" stroke-width="3"/><use xlink:href="#camera" fill="#e5fbff" transform="translate(1086.50 80.50) scale(0.091797)"/>
+    <text x="1110" y="46" text-anchor="middle" font-size="24" fill="#f4fbff">Camera</text>
+    <circle cx="1110" cy="252" r="45" fill="url(#edge)" stroke="#ffc776" stroke-width="3"/><use xlink:href="#lightbulb" fill="#e5fbff" transform="translate(1092.38 228.50) scale(0.091797)"/>
+    <text x="1110" y="329" text-anchor="middle" font-size="24" fill="#f4fbff">Headlamp</text>
+    <path d="M485 578H935" stroke="#061b2c" stroke-width="12"/><path d="M485 578H935" stroke="#c3a6ff" stroke-width="5"/>
+    <text x="710" y="694" text-anchor="middle" font-size="27" fill="#c3a6ff">Rear zone controller</text>
+    <g transform="translate(710 578) scale(0.94)"><use xlink:href="#ecu"/><path d="M-35 38H35" stroke="#c3a6ff" stroke-width="4"/></g><use xlink:href="#network-wired" fill="#c3a6ff" transform="translate(685.56 550.64) scale(0.084861)"/>
+    <circle cx="485" cy="578" r="45" fill="url(#edge)" stroke="#c3a6ff" stroke-width="3"/><use xlink:href="#wave-square" fill="#e5fbff" transform="translate(461.50 554.50) scale(0.091797)"/>
+    <text x="485" y="657" text-anchor="middle" font-size="24" fill="#f4fbff">Parking sensor</text>
+    <circle cx="935" cy="578" r="45" fill="url(#edge)" stroke="#c3a6ff" stroke-width="3"/><use xlink:href="#lock" fill="#e5fbff" transform="translate(917.38 554.50) scale(0.091797)"/>
+    <text x="935" y="657" text-anchor="middle" font-size="24" fill="#f4fbff">Tailgate lock</text>
+  </g>
+  <text x="600" y="727" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" fill="#b5c9dc">Icons adapted from Font Awesome Free by Fonticons, Inc. · CC BY 4.0</text>
+</svg>

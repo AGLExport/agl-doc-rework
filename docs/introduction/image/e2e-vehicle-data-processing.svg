@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-labelledby="title description">
+  <title id="title">End-to-end vehicle data processing</title>
+  <desc id="description">A vehicle decodes and filters signals and buffers selected data. The cellular network carries data to the cloud directly or through an optional network edge. Cloud services analyze fleet data and store results. Collection policies and model updates return to the vehicle.</desc>
+  <metadata>Function icons adapted from Font Awesome Free 7.1.0 by Fonticons, Inc. Copyright 2025 Fonticons, Inc. https://fontawesome.com/ — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — microchip, server, database, chart-line resized and recolored.</metadata>
+  <defs>
+    <radialGradient id="back">
+      <stop stop-color="#204761"/><stop offset="1" stop-color="#081626"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" stroke="#8abed6" opacity=".12" fill="none"/>
+    </pattern>
+    <linearGradient id="paint" x2="1" y2="0">
+      <stop stop-color="#44657b"/><stop offset=".07" stop-color="#daeffa"/>
+      <stop offset=".15" stop-color="#78a1b8"/><stop offset=".32" stop-color="#dae9ed"/>
+      <stop offset=".62" stop-color="#a7c6d6"/><stop offset=".86" stop-color="#648aa3"/>
+      <stop offset=".93" stop-color="#c0e2f1"/><stop offset="1" stop-color="#345267"/>
+    </linearGradient>
+    <linearGradient id="glass" x2=".35" y2="1">
+      <stop stop-color="#416b85"/><stop offset=".48" stop-color="#172c40"/><stop offset="1" stop-color="#051220"/>
+    </linearGradient>
+    <linearGradient id="metal" x2=".35" y2="1">
+      <stop stop-color="#e5f5ff"/><stop offset=".35" stop-color="#8ca7b9"/><stop offset=".6" stop-color="#496176"/><stop offset="1" stop-color="#c3d6e0"/>
+    </linearGradient>
+    <linearGradient id="edge" x2="0" y2="1">
+      <stop stop-color="#365269"/><stop offset="1" stop-color="#101e31"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7"/>
+    </filter>
+    <g id="flank">
+      <path d="M-112 170L-120 119Q-113 100-92 101L-61 112L-75 135Z" fill="url(#paint)" stroke="#122a3c" stroke-width="3"/>
+      <path d="M-118 200L-155 186Q-172 186-172 204L-170 218L-117 220Z" fill="url(#paint)" stroke="#0b2030" stroke-width="4"/>
+      <path d="M-119 196L-145 192L-165 204L-131 206Z" fill="#eefaff"/>
+      <path d="M-115 187L-93 228L-89 413L-111 446Q-128 310-115 187Z" fill="url(#glass)" stroke="#152b3a" stroke-width="4"/>
+      <path d="M-116 310L-90 316" stroke="#07111e" stroke-width="12"/>
+      <path d="M-120 170L-132 222V401L-117 473M-137 310H-122M-130 411L-100 433" stroke="#345066" fill="none" stroke-width="2"/>
+      <path d="M-133 246V275M-133 340V369" stroke="#e1f4ff" stroke-width="5" stroke-linecap="round"/>
+      <path d="M-129 67Q-115 24-73 18L-84 42L-116 77Z" fill="#143146" stroke="#182d3e" stroke-width="3"/>
+      <path d="M-124 57Q-110 33-83 25L-98 40L-119 65Z" fill="#e5ffff" stroke="#91dbff" stroke-width="4"/>
+      <path d="M-119 536L-107 572L-62 590L-76 560Z" fill="#861e38" stroke="#3f243d" stroke-width="4"/>
+      <path d="M-113 547L-99 566L-76 577" stroke="#ff6977" stroke-width="6" fill="none"/>
+      <path d="M-108 86L-76 65L-82 155M-105 485L-78 539" fill="none" stroke="#4f7186" stroke-width="2"/>
+    </g>
+    <g id="car">
+      <rect x="-151" y="66" width="302" height="482" rx="70" fill="#020b15" filter="url(#glow)"/>
+      <path d="M-139 102V500Q-135 583-83 597Q0 615 83 597Q135 583 139 500V102Q139 34 90 14Q0-10-90 14Q-139 34-139 102Z" fill="url(#paint)" stroke="#cceaff" stroke-width="2"/>
+      <path d="M-81 153Q0 125 81 153L103 211Q0 185-103 211Z" fill="url(#glass)" stroke="#173349" stroke-width="5"/>
+      <path d="M-75 157Q0 134 75 157L83 173Q0 151-83 173Z" fill="#8bb6d0" opacity=".32"/>
+      <path d="M-86 219Q0 197 86 219V417Q0 443-86 417Z" fill="url(#paint)" stroke="#436479" stroke-width="2"/>
+      <path d="M-72 230Q0 210 72 230V397Q0 419-72 397Z" fill="url(#glass)" stroke="#172e43" stroke-width="4"/>
+      <path d="M-72 309H72" stroke="#0d273b" stroke-width="6"/>
+      <path d="M-98 445Q0 471 98 445L79 519Q0 536-79 519Z" fill="url(#glass)" stroke="#173349" stroke-width="4"/>
+      <path d="M-105 538Q0 559 105 538M-62 575Q0 587 62 575M-71 16Q0 6 71 16" stroke="#47667e" stroke-width="3" fill="none"/>
+      <use xlink:href="#flank"/><use xlink:href="#flank" transform="scale(-1 1)"/>
+    </g>
+    <g id="ecu">
+      <rect x="-65" y="-53" width="130" height="117" rx="13" fill="#000a16" opacity=".8" filter="url(#glow)"/>
+      <rect x="-62" y="-56" width="124" height="117" rx="12" fill="url(#edge)" stroke="#648092" stroke-width="2"/>
+      <rect x="-62" y="-61" width="124" height="108" rx="11" fill="url(#metal)" stroke="#d3e8f2" stroke-width="2"/>
+      <path d="M-54-37H54M-54-31H54M-54 23H54M-54 29H54" stroke="#192f44" opacity=".7" stroke-width="3"/>
+      <rect x="-46" y="-46" width="92" height="80" rx="8" fill="url(#edge)" stroke="#101e30" stroke-width="3"/>
+      <path d="M-53-53h4m98 0h4M-53 39h4m98 0h4" stroke="#23384d" stroke-width="5" stroke-linecap="round"/>
+      <rect x="-39" y="49" width="78" height="18" rx="3" fill="#0a1622" stroke="#728da2" stroke-width="2"/>
+      <path d="M-30 53v9m10-9v9m10-9v9m10-9v9m10-9v9m10-9v9m10-9v9" stroke="#d6ae64" stroke-width="4"/>
+      <path d="M-35 38H35" stroke="#76f7e2" stroke-width="3"/>
+    </g>
+    <!-- Font Awesome Free 7.1.0 by @fontawesome, Copyright 2025 Fonticons, Inc. CC BY 4.0. -->
+    <path id="microchip" d="M176 24c0-13.3-10.7-24-24-24s-24 10.7-24 24v40c-35.3 0-64 28.7-64 64H24c-13.3 0-24 10.7-24 24s10.7 24 24 24h40v56H24c-13.3 0-24 10.7-24 24s10.7 24 24 24h40v56H24c-13.3 0-24 10.7-24 24s10.7 24 24 24h40c0 35.3 28.7 64 64 64v40c0 13.3 10.7 24 24 24s24-10.7 24-24v-40h56v40c0 13.3 10.7 24 24 24s24-10.7 24-24v-40h56v40c0 13.3 10.7 24 24 24s24-10.7 24-24v-40c35.3 0 64-28.7 64-64h40c13.3 0 24-10.7 24-24s-10.7-24-24-24h-40v-56h40c13.3 0 24-10.7 24-24s-10.7-24-24-24h-40v-56h40c13.3 0 24-10.7 24-24s-10.7-24-24-24h-40c0-35.3-28.7-64-64-64V24c0-13.3-10.7-24-24-24s-24 10.7-24 24v40h-56V24c0-13.3-10.7-24-24-24s-24 10.7-24 24v40h-56zm-16 104h192c17.7 0 32 14.3 32 32v192c0 17.7-14.3 32-32 32H160c-17.7 0-32-14.3-32-32V160c0-17.7 14.3-32 32-32m16 48v160h160V176z"/>
+    <path id="server" d="M64 32C28.7 32 0 60.7 0 96v64c0 35.3 28.7 64 64 64h320c35.3 0 64-28.7 64-64V96c0-35.3-28.7-64-64-64zm216 72a24 24 0 1 1 0 48 24 24 0 1 1 0-48m56 24a24 24 0 1 1 48 0 24 24 0 1 1-48 0M64 288c-35.3 0-64 28.7-64 64v64c0 35.3 28.7 64 64 64h320c35.3 0 64-28.7 64-64v-64c0-35.3-28.7-64-64-64zm216 72a24 24 0 1 1 0 48 24 24 0 1 1 0-48m56 24a24 24 0 1 1 48 0 24 24 0 1 1-48 0"/>
+    <path id="database" d="M448 205.8c-14.8 9.8-31.8 17.7-49.5 24-47 16.8-108.7 26.2-174.5 26.2s-127.6-9.5-174.5-26.2c-17.6-6.3-34.7-14.2-49.5-24V288c0 44.2 100.3 80 224 80s224-35.8 224-80zm0-77.8V80c0-44.2-100.3-80-224-80S0 35.8 0 80v48c0 44.2 100.3 80 224 80s224-35.8 224-80m-49.5 261.8C351.6 406.5 289.9 416 224 416s-127.6-9.5-174.5-26.2c-17.6-6.3-34.7-14.2-49.5-24V432c0 44.2 100.3 80 224 80s224-35.8 224-80v-66.2c-14.8 9.8-31.8 17.7-49.5 24"/>
+    <path id="chart-line" d="M64 64c0-17.7-14.3-32-32-32S0 46.3 0 64v336c0 44.2 35.8 80 80 80h400c17.7 0 32-14.3 32-32s-14.3-32-32-32H80c-8.8 0-16-7.2-16-16zm406.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L320 210.7l-57.4-57.3c-12.5-12.5-32.8-12.5-45.3 0l-96 96c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l73.4-73.4 57.4 57.4c12.5 12.5 32.8 12.5 45.3 0l128-128z"/>
+  </defs>
+  <rect width="1200" height="750" rx="22" fill="url(#back)"/>
+  <rect width="1200" height="750" rx="22" fill="url(#grid)"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="bold" fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <use xlink:href="#car" transform="translate(160 38) scale(.56)"/>
+    <path d="M225 209H384M539 209H648M806 209H875" stroke="#061b2c" stroke-width="12"/><path d="M225 209H384M539 209H648M806 209H875" stroke="#5effed" stroke-width="12" filter="url(#glow)"/><path d="M225 209H384M539 209H648M806 209H875" stroke="#5effed" stroke-width="5"/>
+    <path d="M384 209l-19 -11v22Z" fill="#5effed"/>
+    <path d="M648 209l-19 -11v22Z" fill="#5effed"/>
+    <path d="M875 209l-19 -11v22Z" fill="#5effed"/>
+    <text x="310" y="181" text-anchor="middle" font-size="20" fill="#5effed">Selected data</text>
+    <path d="M540 209H575Q596 209 596 188V82Q596 60 618 60H901Q925 60 925 84V133" stroke="#5effed" stroke-width="4" stroke-dasharray="10 10"/>
+    <path d="M925 138l-10 -18h20Z" fill="#5effed"/>
+    <text x="758" y="40" text-anchor="middle" font-size="24" fill="#5effed">Direct to cloud</text>
+    <g transform="translate(460 205)">
+    <path d="M-65 131L0-91L65 131M-54 94L43 56L-31 22L21-16L-11-52M54 94L-43 56L31 22L-21-16L11-52M-74 133H74" stroke="#bfdbea" stroke-width="5"/>
+    <path d="M-42 56H42M-30 22H30M-20-16H20M-53 94H53" stroke="#86aac2" stroke-width="4"/>
+    <path d="M-33-128Q-67-92-33-56M33-128Q67-92 33-56M-59-153Q-110-92-59-31M59-153Q110-92 59-31" stroke="#5effed" stroke-width="6"/>
+    <circle cy="-92" r="15" fill="#5effed" filter="url(#glow)"/><circle cy="-92" r="10" fill="#c9fffb"/>
+    </g>
+    <g transform="translate(160 209) scale(0.91)"><use xlink:href="#ecu"/><path d="M-35 38H35" stroke="#5effed" stroke-width="4"/></g><use xlink:href="#microchip" fill="#5effed" transform="translate(136.34 179.88) scale(0.092422)"/>
+    <rect x="650" y="134" width="155" height="152" rx="15" fill="url(#metal)" stroke="#cceaff" stroke-width="2"/>
+    <rect x="661" y="145" width="133" height="130" rx="9" fill="url(#edge)" stroke="#101e30" stroke-width="3"/>
+    <use xlink:href="#server" fill="#ffc776" transform="translate(687.75 163.00) scale(0.179688)"/>
+    <path d="M933 301C874 301 856 218 912 188C904 127 982 100 1018 147C1048 80 1165 120 1150 204C1200 222 1185 301 1137 301Z" fill="url(#edge)" stroke="#a8d8f8" stroke-width="5"/>
+    <use xlink:href="#database" fill="#92d8ff" transform="translate(950.88 194.00) scale(0.121094)"/>
+    <use xlink:href="#chart-line" fill="#92d8ff" transform="translate(1057.00 191.00) scale(0.132812)"/>
+    <path d="M1033 182V267" stroke="#547591" stroke-width="3"/>
+    <path d="M1030 578V619H160V578" stroke="#061b2c" stroke-width="12"/><path d="M1030 578V619H160V578" stroke="#c7acff" stroke-width="12" filter="url(#glow)"/><path d="M1030 578V619H160V578" stroke="#c7acff" stroke-width="5"/>
+    <path d="M160 574l-12 22h24Z" fill="#c7acff"/>
+    <path d="M790 619l19 -11v22Z" fill="#c7acff"/>
+    <path d="M395 619l19 -11v22Z" fill="#c7acff"/>
+    <text x="600" y="669" text-anchor="middle" font-size="28" fill="#c7acff">Collection policies and model updates</text>
+    <text x="160" y="412" text-anchor="middle" font-size="29" fill="#5effed">Device edge</text>
+    <text x="160" y="448" text-anchor="middle" font-size="23" fill="#e1edf5">Decode signals</text>
+    <text x="160" y="479" text-anchor="middle" font-size="23" fill="#e1edf5">Filter or aggregate</text>
+    <text x="160" y="510" text-anchor="middle" font-size="23" fill="#e1edf5">Run local inference</text>
+    <text x="160" y="541" text-anchor="middle" font-size="23" fill="#e1edf5">Buffer selected data</text>
+    <text x="460" y="412" text-anchor="middle" font-size="29" fill="#92d8ff">Cellular network</text>
+    <text x="460" y="448" text-anchor="middle" font-size="23" fill="#e1edf5">Transport data</text>
+    <text x="460" y="479" text-anchor="middle" font-size="23" fill="#e1edf5">between vehicle</text>
+    <text x="460" y="510" text-anchor="middle" font-size="23" fill="#e1edf5">and cloud</text>
+    <text x="728" y="412" text-anchor="middle" font-size="29" fill="#ffc776">Network edge</text>
+    <text x="728" y="448" text-anchor="middle" font-size="23" fill="#e1edf5">Optional processing</text>
+    <text x="728" y="479" text-anchor="middle" font-size="23" fill="#e1edf5">near the vehicle</text>
+    <text x="1030" y="412" text-anchor="middle" font-size="29" fill="#92d8ff">Cloud</text>
+    <text x="1030" y="448" text-anchor="middle" font-size="23" fill="#e1edf5">Analyze fleet data</text>
+    <text x="1030" y="479" text-anchor="middle" font-size="23" fill="#e1edf5">Store results</text>
+    <text x="1030" y="510" text-anchor="middle" font-size="23" fill="#e1edf5">Run remote services</text>
+  </g>
+  <text x="600" y="727" font-family="Arial, Helvetica, sans-serif" font-size="18" text-anchor="middle" fill="#b5c9dc">Icons adapted from Font Awesome Free by Fonticons, Inc. · CC BY 4.0</text>
+</svg>
