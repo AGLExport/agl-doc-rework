@@ -1,0 +1,47 @@
+# AGL Documentation
+
+See the [home page](docs/index.md) and [contributor guide](docs/contributing.md).
+
+The site uses Material for MkDocs. Define navigation and headings in `structure.yml` only.
+MkDocs loads navigation through `hooks/site.py`. Configure
+styles in `docs/assets/stylesheets/extra.css`, and the banner in `overrides/main.html`.
+
+## Preview locally
+
+From the repository root, use Python 3.12 to create a virtual environment.
+
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m mkdocs serve
+```
+
+Open <http://127.0.0.1:8000/>. The preview reloads when you edit files in
+`docs/` or change `structure.yml`. To run the same build and link checks as CI, use:
+
+```bash
+python scripts/validate_structure.py
+python -m mkdocs build --strict
+python scripts/validate_site.py site --site-url http://127.0.0.1:8000/
+```
+
+## Publish all documentation branches
+
+In **Settings → Pages**, set **Source** to **GitHub Actions**. Push the
+[workflow](.github/workflows/pages.yml) to the default branch and include it
+in new branches. A push to any branch containing the workflow rebuilds all
+remote branches with a root `mkdocs.yml`. Each branch must include its build
+dependencies and `scripts/validate_site.py`. Pull requests only run checks.
+
+- [Production](https://aglexport.github.io/agl-doc-rework/) serves `main`.
+- [Branch directory](https://aglexport.github.io/agl-doc-rework/branches/) lists all published branches.
+- [Premain](https://aglexport.github.io/agl-doc-rework/branches/premain/) serves `premain`.
+
+The root shows the directory until `main` is available. Reserve `branches/`
+at the site root for previews. Simple lowercase names appear directly in
+URLs. Other names, including names with slashes, use a stable hashed path.
+
+All published branches are visible to site visitors. Keep private drafts out
+of these branches. If any build fails, the previous deployment stays live.
+Run the workflow manually to refresh the directory after deleting a branch.

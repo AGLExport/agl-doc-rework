@@ -1,0 +1,28 @@
+# Repository Guidelines
+
+## Documentation Language
+
+All documentation must be written in English. This requirement applies to the README, published pages, page titles, navigation links, image captions, alternative text, diagram labels, and examples. Keep the site language set to `en` in `mkdocs.yml`.
+
+## Project Structure
+
+GitHub Actions builds all documentation branches with Material for MkDocs. The site root serves `main`. Reserve `branches/` for the generated directory and public branch previews. Store each page as a Markdown file under `docs/`. Use lowercase filenames with hyphens, such as `host-setup.md`. Store SVG, JPEG, and PNG images in `docs/images/`.
+
+## Required Documentation Structure
+
+Read [structure.yml](structure.yml) before editing documentation. It defines the allowed pages, navigation labels, section hierarchy, and heading order under `docs/`.
+
+- For content edits, preserve all paths, navigation entries, and headings. Edit the text under the existing headings.
+- Only change the structure when the user explicitly requests a structural change. If the requested content has no suitable location, propose a location and ask before creating it.
+- For an authorized change, update `structure.yml` first. Keep `nav` exclusively in `structure.yml`. Update the affected files and links, and synchronize the table of contents in `docs/index.md`. Put each section's `index.md` first. Use one H1 per page.
+- Use numbered lists for procedures and fenced code blocks for commands.
+
+## Validation
+
+Run `python scripts/validate_structure.py` before building. The MkDocs hook loads navigation from `structure.yml`. Check that each Markdown file under `docs/` appears exactly once in navigation and has a matching `headings` entry. Compare heading levels, text, and order, ignoring fenced examples. Report any unresolved mismatch.
+
+Run `python -m mkdocs build --strict` and `python scripts/validate_site.py site`. Preview changes with `python -m mkdocs serve`. Follow links from the table of contents and check that images load. Verify that the page title, body, and all visible labels are in English. Run `git diff --cached --check` after staging changes to catch whitespace errors.
+
+## Commits and Pull Requests
+
+Use a short imperative commit subject, such as `Add host setup instructions`. In the pull request, describe the change, link related issues, and list the checks you performed. Include screenshots when they help reviewers assess layout changes.

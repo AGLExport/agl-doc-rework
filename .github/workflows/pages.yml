@@ -1,0 +1,134 @@
+name: Deploy documentation to GitHub Pages
+
+on:
+  push:
+    branches: ['**']
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# Every publication includes all current branches, even after concurrent pushes.
+concurrency:
+  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'publication' }}
+  cancel-in-progress: false
+
+jobs:
+  plan:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: read
+    outputs:
+      branches: ${{ steps.matrix.outputs.branches }}
+      base: ${{ steps.pages.outputs.base_url }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/configure-pages@v6
+        if: github.event_name != 'pull_request'
+        id: pages
+      - id: matrix
+        run: |
+          if [[ "$GITHUB_EVENT_NAME" == pull_request ]]; then
+            echo "branches=[{\"name\":\"preview\",\"sha\":\"$GITHUB_SHA\",\"path\":\"\"}]" >> "$GITHUB_OUTPUT"
+          else
+            branches=$(python3 scripts/pages_branches.py)
+            echo "branches=$branches" >> "$GITHUB_OUTPUT"
+          fi
+
+  build:
+    needs: plan
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        branch: ${{ fromJSON(needs.plan.outputs.branches) }}
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ matrix.branch.sha }}
+          persist-credentials: false
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: python -m pip install -r requirements.txt
+      - name: Validate documentation structure
+        run: python scripts/validate_structure.py
+      - name: Build documentation and validate links
+        env:
+          MKDOCS_SITE_URL: ${{ needs.plan.outputs.base || 'http://127.0.0.1:8000' }}/${{ matrix.branch.path }}
+        run: |
+          python -m mkdocs build --strict
+          python scripts/validate_site.py site --site-url "$MKDOCS_SITE_URL"
+      - uses: actions/upload-artifact@v6
+        with:
+          name: docs-${{ strategy.job-index }}
+          path: site/
+          if-no-files-found: error
+
+  package:
+    if: github.event_name != 'pull_request'
+    needs: [plan, build]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v7
+        with:
+          pattern: docs-*
+          path: builds
+      - name: Assemble the site and branch directory
+        env:
+          BRANCHES: ${{ needs.plan.outputs.branches }}
+        run: |
+          python3 - <<'PY'
+          import html, json, os, shutil
+          from pathlib import Path
+
+          root = Path("public")
+          links = []
+          branches = json.loads(os.environ["BRANCHES"])
+          builds = Path("builds")
+          for i, branch in enumerate(branches):
+              source = builds / f"docs-{i}"
+              # download-artifact v7 extracts a single match directly into builds/.
+              if len(branches) == 1 and (builds / "index.html").is_file():
+                  source = builds
+              if not (source / "index.html").is_file():
+                  found = sorted(str(p) for p in builds.glob("*"))
+                  raise SystemExit(
+                      f"Missing {source}/index.html for branch {branch['name']!r}. "
+                      f"Downloaded entries: {found}"
+                  )
+              if not branch["path"] and (source / "branches").exists():
+                  raise SystemExit("The /branches/ path is reserved for previews.")
+              shutil.copytree(source, root / branch["path"], dirs_exist_ok=True)
+              url = "../" + branch["path"]
+              links.append(f'<li><a href="{url}">{html.escape(branch["name"])}</a></li>')
+          index = root / "branches/index.html"
+          index.parent.mkdir(exist_ok=True)
+          index.write_text('<!doctype html><html lang="en"><meta charset="utf-8">'
+                           '<title>AGL Documentation branches</title><h1>AGL Documentation branches</h1>'
+                           '<ul>' + ''.join(links) + '</ul></html>')
+          if not (root / "index.html").exists():
+              (root / "index.html").write_text(index.read_text().replace('href="../', 'href="'))
+          PY
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: public/
+
+  deploy:
+    needs: package
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,27 @@
+# Paths are relative to docs/. Preserve the order of sections and pages.
+nav:
+  - Home: index.md
+  - Guides:
+      - guides/index.md
+      - Local preview:
+          - guides/local-preview/index.md
+          - Set up Python: guides/local-preview/setup.md
+          - Run the preview server: guides/local-preview/serve.md
+  - Contributor guide: contributing.md
+
+# Exact Markdown headings in document order, including heading levels.
+headings:
+  index.md:
+    - "# AGL Documentation"
+    - "## Table of contents"
+  guides/index.md:
+    - "# Guides"
+  guides/local-preview/index.md:
+    - "# Local preview"
+  guides/local-preview/setup.md:
+    - "# Set up Python"
+  guides/local-preview/serve.md:
+    - "# Run the preview server"
+  contributing.md:
+    - "# How to add a documentation page"
+    - "## Organize pages in subdirectories"
