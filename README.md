@@ -2,7 +2,7 @@
 
 See the [home page](docs/index.md) and [contributor guide](docs/contributing.md).
 
-The site uses Material for MkDocs. Define navigation and headings in `structure.yml` only.
+The site uses Material for MkDocs. Define navigation and H1 and H2 headings in `structure.yml` only.
 MkDocs loads navigation through `hooks/site.py`. Configure
 styles in `docs/assets/stylesheets/extra.css`, and the banner in `overrides/main.html`.
 
@@ -28,13 +28,20 @@ python scripts/validate_site.py site --site-url http://127.0.0.1:8000/
 
 ## Publish all documentation branches
 
-In **Settings → Pages**, set **Source** to **GitHub Actions**. Push the
-[workflow](.github/workflows/pages.yml) to the default branch and include it
-in new branches. A push to any branch containing the workflow rebuilds all
-remote branches with a root `mkdocs.yml`. Each branch must include its build
-dependencies and `scripts/validate_site.py`. Pull requests only run checks.
+Set `main` as the default branch. In **Settings → Pages**, set **Source** to
+**GitHub Actions**. In **Settings → Environments → github-pages**, allow
+`main` to deploy. Install both workflows on `main` and include them in each
+documentation branch.
 
-- [Production](https://aglexport.github.io/agl-doc-rework/) serves `main`.
+Pushes to `main` run the [Pages workflow](.github/workflows/pages.yml) directly.
+Other branches run the [update workflow](.github/workflows/branch-update.yml),
+which triggers the Pages workflow on `main` after a successful push run.
+The Pages workflow builds all remote branches with a root `mkdocs.yml` from
+their current commits. Each branch must include its build dependencies and
+`scripts/validate_structure.py` and `scripts/validate_site.py`.
+Pull requests only run checks. Select `main` for manual deployments.
+
+- [Production](https://aglexport.github.io/agl-doc-rework/) serves `main`. Choose a branch under **Documentation branches** on the home page.
 - [Branch directory](https://aglexport.github.io/agl-doc-rework/branches/) lists all published branches.
 - [Premain](https://aglexport.github.io/agl-doc-rework/branches/premain/) serves `premain`.
 

@@ -25,7 +25,7 @@ class Headings(Treeprocessor):
     def run(self, root):
         self.items = [
             "#" * int(el.tag[1]) + " " + (el.text or "").strip()
-            for el in root.iter() if re.fullmatch(r"h[1-6]", el.tag)
+            for el in root.iter() if el.tag in ("h1", "h2")
         ]
 
 
@@ -90,8 +90,11 @@ def validate(root):
             errors.append(f"{path}: expected exactly one H1")
         if path not in expected:
             errors.append(f"{path}: missing headings definition")
-        elif found != expected[path]:
-            errors.append(f"{path}: expected {expected[path]!r}, found {found!r}")
+        else:
+            # Older definitions may still list subheadings.
+            required = [h for h in expected[path] if not re.match(r"^#{3,6} ", h)]
+            if found != required:
+                errors.append(f"{path}: expected {required!r}, found {found!r}")
     return errors
 
 

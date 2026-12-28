@@ -1,6 +1,8 @@
 # Paths are relative to docs/. Preserve the order of sections and pages.
 nav:
   - Home: index.md
+  - AGL Overview:
+      - organization/index.md
   - Guides:
       - guides/index.md
       - Local preview:
@@ -9,11 +11,17 @@ nav:
           - Run the preview server: guides/local-preview/serve.md
   - Contributor guide: contributing.md
 
-# Exact Markdown headings in document order, including heading levels.
+# List H1 and H2 headings in document order. H3 through H6 are unrestricted.
 headings:
   index.md:
     - "# AGL Documentation"
+    - "## Welcome to the Automotive Grade Linux Documentation"
     - "## Table of contents"
+  organization/index.md:
+    - "# Automotive Grade Linux"
+    - "## What is Automotive Grade Linux?"
+    - "## Participate"
+    - "## Platforms"
   guides/index.md:
     - "# Guides"
   guides/local-preview/index.md:

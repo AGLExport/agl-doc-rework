@@ -41,6 +41,12 @@ class StructureTests(unittest.TestCase):
         self.spec.write_text(self.spec.read_text().replace("[index.md,", "[index.md, index.md,"))
         self.assertIn("found 2", validate(self.root)[0])
 
+    def test_unrestricted_subheadings(self):
+        self.home.write_text("# Home\n### First\n## Contents\n#### More\n##### Details\n###### Notes\n")
+        self.assertEqual(validate(self.root), [])
+        self.spec.write_text(self.spec.read_text().replace('"## Contents"', '"## Contents", "### Old"'))
+        self.assertEqual(validate(self.root), [])
+
     def test_heading_changes(self):
         for text in ["# Home\n", "# Home\n### Contents", "## Contents\n# Home",
                      "# Home\n## New", "# Home\n# Contents"]:

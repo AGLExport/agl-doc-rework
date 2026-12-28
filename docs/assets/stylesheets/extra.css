@@ -4,16 +4,73 @@
   --md-primary-fg-color--dark: #102039;
   --md-accent-fg-color: #d73f35;
   --md-default-bg-color: #fcfcfd;
+  --agl-link: #075db3;
+  --agl-link-visited: #713da1;
+  --agl-link-active: #003e80;
 }
 [data-md-color-scheme="slate"] {
   --md-primary-fg-color: #182b45;
   --md-accent-fg-color: #ff8a7e;
+  --agl-link: #82caff;
+  --agl-link-visited: #d4afff;
+  --agl-link-active: #c5e8ff;
 }
 .md-grid { max-width: 80rem; }
 .md-header .md-logo img { height: 1.7rem; width: auto; }
 .md-typeset { line-height: 1.65; }
+/* Keep article links distinct from navigation, buttons and heading anchors. */
+.md-content__inner.md-typeset a[href]:not(.headerlink, .md-button, .sodev-architecture) {
+  color: var(--agl-link);
+  text-decoration: underline;
+  text-decoration-thickness: .08em;
+  text-underline-offset: .18em;
+}
+.md-content__inner.md-typeset a[href]:not(.headerlink, .md-button, .sodev-architecture):visited {
+  color: var(--agl-link-visited);
+}
+.md-content__inner.md-typeset a[href]:not(.headerlink, .md-button, .sodev-architecture):is(:hover, :focus-visible) {
+  color: var(--agl-link-active);
+  text-decoration-thickness: .15em;
+}
+.md-content__inner.md-typeset a[href]:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
 .md-typeset h1 { font-weight: 700; letter-spacing: -.025em; }
 .md-typeset h2 { font-weight: 650; }
+.md-typeset .agl-branches {
+  --agl-link: #075db3;
+  --agl-link-visited: #713da1;
+  --agl-link-active: #003e80;
+  margin-top: 2rem;
+  padding: .75rem 1rem;
+  border: 2px solid #8796aa;
+  border-radius: .4rem;
+  background: #fff;
+  color: #182b45;
+}
+.md-typeset .agl-branches ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .25rem 1rem;
+  padding: 0;
+  margin: .3rem 0 0;
+  list-style: none;
+}
+.md-typeset .agl-branches li {
+  margin: 0;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.md-typeset .agl-branches a {
+  display: inline-block;
+  text-decoration: underline;
+  text-underline-offset: .15em;
+}
+.md-typeset .agl-branches a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 3px;
+}
 .md-typeset .grid.cards > ul > li {
   border-radius: .6rem;
   border: 1px solid var(--md-default-fg-color--lightest);

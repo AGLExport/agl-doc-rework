@@ -2,7 +2,7 @@
 
 Write all documentation in English, including titles, image descriptions, and diagram labels.
 
-1. For an approved addition, register the page in `structure.yml` under `nav` and list its exact headings under `headings`. Create a Markdown file in `docs/`. Use lowercase letters and hyphens in the filename, for example `setup.md`.
+1. For an approved addition, register the page in `structure.yml` under `nav` and list its H1 and H2 headings in order under `headings`. You can use H3 through H6 freely. Create a Markdown file in `docs/`. Use lowercase letters and hyphens in the filename, for example `setup.md`.
 2. Start the page with a single top-level heading, such as `# Set up your development environment`.
 3. Save images in `docs/images/` as SVG, JPEG, or PNG files. Use relative paths and descriptive alternative text, for example `![System architecture](images/overview.svg)`.
 4. Add a link to the table of contents in `docs/index.md`, for example `- [Set up your development environment](setup.md)`.

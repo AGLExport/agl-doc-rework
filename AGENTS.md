@@ -10,16 +10,16 @@ GitHub Actions builds all documentation branches with Material for MkDocs. The s
 
 ## Required Documentation Structure
 
-Read [structure.yml](structure.yml) before editing documentation. It defines the allowed pages, navigation labels, section hierarchy, and heading order under `docs/`.
+Read [structure.yml](structure.yml) before editing documentation. It defines the allowed pages, navigation labels, section hierarchy, and H1 and H2 heading order under `docs/`.
 
-- For content edits, preserve all paths, navigation entries, and headings. Edit the text under the existing headings.
+- For content edits, preserve all paths, navigation entries, and H1 and H2 headings. You may add, edit, reorder, or remove H3 through H6 headings.
 - Only change the structure when the user explicitly requests a structural change. If the requested content has no suitable location, propose a location and ask before creating it.
 - For an authorized change, update `structure.yml` first. Keep `nav` exclusively in `structure.yml`. Update the affected files and links, and synchronize the table of contents in `docs/index.md`. Put each section's `index.md` first. Use one H1 per page.
 - Use numbered lists for procedures and fenced code blocks for commands.
 
 ## Validation
 
-Run `python scripts/validate_structure.py` before building. The MkDocs hook loads navigation from `structure.yml`. Check that each Markdown file under `docs/` appears exactly once in navigation and has a matching `headings` entry. Compare heading levels, text, and order, ignoring fenced examples. Report any unresolved mismatch.
+Run `python scripts/validate_structure.py` before building. The MkDocs hook loads navigation from `structure.yml`. Check that each Markdown file under `docs/` appears exactly once in navigation and has a matching `headings` entry. Compare the levels, text, and order of H1 and H2 headings, ignoring fenced examples. Report any unresolved mismatch.
 
 Run `python -m mkdocs build --strict` and `python scripts/validate_site.py site`. Preview changes with `python -m mkdocs serve`. Follow links from the table of contents and check that images load. Verify that the page title, body, and all visible labels are in English. Run `git diff --cached --check` after staging changes to catch whitespace errors.
 

@@ -1,0 +1,16 @@
+name: Documentation branch updated
+
+on:
+  push:
+    branches:
+      - '**'
+      - '!main'
+
+permissions: {}
+
+jobs:
+  notify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Request a fresh build on the default branch
+        run: echo "The Pages workflow will rebuild the current branch snapshots."

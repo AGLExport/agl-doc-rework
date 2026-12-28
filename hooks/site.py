@@ -1,4 +1,6 @@
 """Load the documentation navigation and mark the site for GitHub Pages."""
+import json
+import os
 from pathlib import Path
 
 import yaml
@@ -14,6 +16,9 @@ def on_config(config):
         if not isinstance(spec, dict) or not spec.get("nav"):
             raise ConfigurationError(f"{path}: expected a nonempty nav list")
         config.nav = Nav().run_validation(spec["nav"])
+        config.extra["published_branches"] = json.loads(os.environ.get("MKDOCS_BRANCHES", "[]"))
+    except json.JSONDecodeError as exc:
+        raise ConfigurationError(f"Invalid MKDOCS_BRANCHES: {exc}") from exc
     except (OSError, yaml.YAMLError, ValidationError) as exc:
         raise ConfigurationError(f"{path}: {exc}") from exc
     return config
