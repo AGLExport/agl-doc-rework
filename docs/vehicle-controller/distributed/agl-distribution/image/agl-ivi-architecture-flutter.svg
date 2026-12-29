@@ -1,0 +1,212 @@
+<?xml version='1.0' encoding='utf-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="2102" height="1740" viewBox="0 0 2102 1740" role="img" aria-labelledby="title desc" xml:lang="en">
+ <title id="title">AGL IVI Flutter software architecture</title>
+ <desc id="desc">Applications, frameworks, application services, system services, Linux kernel and hardware.</desc>
+ <defs>
+<marker id="a0" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6Z" fill="#245b96" /></marker>
+<marker id="a1" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6Z" fill="#006e6b" /></marker>
+<marker id="a2" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6Z" fill="#a14c19" /></marker>
+<marker id="a3" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6Z" fill="#68469b" /></marker>
+<marker id="a4" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6Z" fill="#425f73" /></marker>
+<marker id="a5" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto-start-reverse"><path d="M0 0 L6 3 L0 6Z" fill="#33485e" /></marker>
+</defs>
+ <g font-family="Noto Sans, DejaVu Sans, sans-serif">
+<rect x="0" y="0" width="2102" height="1740" rx="0" fill="#ffffff" stroke="none" stroke-width="2" />
+<g id="applications">
+<rect x="24" y="20" width="2054.0" height="222" rx="12" fill="#c8daeb" stroke="#8ba6be" stroke-width="2" />
+<rect x="24" y="20" width="278" height="222" rx="12" fill="#132d43" stroke="none" stroke-width="2" />
+<text x="44" y="141.0" font-size="27" fill="white" font-weight="700" text-anchor="start">Applications</text>
+<rect x="332.5" y="36" width="373" height="190" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="352.5" y="91.0" font-size="24" fill="#245b96" font-weight="700" text-anchor="start">flutter-ics-homescreen</text>
+<text x="352.5" y="124.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Dashboard, HVAC, media, radio</text>
+<text x="352.5" y="156.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Audio, Bluetooth, profiles, settings</text>
+<text x="352.5" y="188.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">App launcher</text>
+<rect x="841.5" y="36" width="231" height="190" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="861.5" y="123.0" font-size="24" fill="#245b96" font-weight="700" text-anchor="start">navigation</text>
+<text x="861.5" y="156.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">ondemandnavi / Qt</text>
+<rect x="1259.5" y="36" width="271" height="190" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1279.5" y="139.0" font-size="24" fill="#245b96" font-weight="700" text-anchor="start">camera-gstreamer</text>
+<rect x="1713" y="36" width="250" height="190" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1733" y="139.0" font-size="24" fill="#245b96" font-weight="700" text-anchor="start">Weston Terminal</text>
+</g>
+<g id="frameworks">
+<rect x="24" y="300" width="2054.0" height="186" rx="12" fill="#d6e4f0" stroke="#8ba6be" stroke-width="2" />
+<rect x="24" y="300" width="278" height="186" rx="12" fill="#132d43" stroke="none" stroke-width="2" />
+<text x="44" y="384.5" font-size="27" fill="white" font-weight="700" text-anchor="start">Application</text>
+<text x="44" y="421.5" font-size="27" fill="white" font-weight="700" text-anchor="start">frameworks</text>
+<rect x="332" y="316" width="374" height="154" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="352" y="353.0" font-size="24" fill="#245b96" font-weight="700" text-anchor="start">Flutter Engine</text>
+<text x="352" y="386.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Dart, Flutter Widgets, flutter-auto</text>
+<text x="352" y="418.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Wayland Vulkan, agl_shell</text>
+<text x="352" y="450.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Qt Quick / Qt Wayland (navigation)</text>
+<rect x="789" y="316" width="336" height="154" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="809" y="353.0" font-size="24" fill="#68469b" font-weight="700" text-anchor="start">Media clients</text>
+<text x="809" y="386.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Dart MPD and Radio clients</text>
+<text x="809" y="418.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">BlueZ native clients</text>
+<text x="809" y="450.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">GStreamer, Flite, Open JTalk</text>
+<rect x="1227" y="316" width="336" height="154" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1247" y="353.0" font-size="24" fill="#a14c19" font-weight="700" text-anchor="start">Vehicle signal clients</text>
+<text x="1247" y="386.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Dart ValClient</text>
+<text x="1247" y="418.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Qt VehicleSignals (navigation)</text>
+<text x="1247" y="450.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">VAL gRPC</text>
+<rect x="1657" y="316" width="362" height="154" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1677" y="353.0" font-size="24" fill="#006e6b" font-weight="700" text-anchor="start">Application APIs</text>
+<text x="1677" y="386.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Dart AppLauncher, StorageClient</text>
+<text x="1677" y="418.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Qt Location, MapLibre</text>
+<text x="1677" y="450.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">GStreamer, waylandsink</text>
+</g>
+<g id="application-services">
+<rect x="24" y="546" width="2054.0" height="228" rx="12" fill="#c8daeb" stroke="#8ba6be" stroke-width="2" />
+<rect x="24" y="546" width="278" height="228" rx="12" fill="#132d43" stroke="none" stroke-width="2" />
+<text x="44" y="651.5" font-size="27" fill="white" font-weight="700" text-anchor="start">Application</text>
+<text x="44" y="688.5" font-size="27" fill="white" font-weight="700" text-anchor="start">services</text>
+<rect x="789" y="562" width="336" height="88" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="809" y="598.0" font-size="24" fill="#68469b" font-weight="700" text-anchor="start">agl-service-radio</text>
+<text x="809" y="631.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">gRPC, GStreamer, pipewiresink</text>
+<rect x="796" y="670" width="322" height="88" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="816" y="706.0" font-size="24" fill="#68469b" font-weight="700" text-anchor="start">agl-service-audiomixer</text>
+<text x="816" y="739.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">libwireplumber, mixer-api</text>
+<rect x="1238" y="562" width="314" height="64" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1258" y="588" font-size="22" fill="#a14c19" font-weight="700" text-anchor="start">KUKSA.val Databroker</text>
+<text x="1258" y="612" font-size="18" fill="#132d43" font-weight="400" text-anchor="start">kuksa-databroker, VSS</text>
+<rect x="1244" y="714" width="302" height="44" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1264" y="744" font-size="22" fill="#a14c19" font-weight="700" text-anchor="start">agl-service-hvac</text>
+<rect x="1658.5" y="562" width="359" height="88" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1678.5" y="598.0" font-size="24" fill="#006e6b" font-weight="700" text-anchor="start">agl-persistent-storage-api</text>
+<text x="1678.5" y="631.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">gRPC, RocksDB</text>
+<rect x="1247.5" y="642" width="295" height="56" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1267.5" y="668" font-size="22" fill="#a14c19" font-weight="700" text-anchor="start">agl-vss-helper</text>
+<text x="1267.5" y="692" font-size="18" fill="#132d43" font-weight="400" text-anchor="start">VSS actuator mock, VAL gRPC</text>
+</g>
+<g id="system-services">
+<rect x="24" y="834" width="2054.0" height="408" rx="12" fill="#d6e4f0" stroke="#8ba6be" stroke-width="2" />
+<rect x="24" y="834" width="278" height="408" rx="12" fill="#132d43" stroke="none" stroke-width="2" />
+<text x="44" y="1029.5" font-size="24.5" fill="white" font-weight="700" text-anchor="start">Atomic services /</text>
+<text x="44" y="1066.5" font-size="25.7" fill="white" font-weight="700" text-anchor="start">System services</text>
+<rect x="356" y="850" width="326" height="112" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="376" y="882.0" font-size="24" fill="#245b96" font-weight="700" text-anchor="start">agl-compositor</text>
+<text x="376" y="915.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">libweston, Wayland, xdg-shell</text>
+<text x="376" y="947.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">agl_shell, agl_shell_ext</text>
+<rect x="371.5" y="980" width="295" height="112" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="391.5" y="1012.0" font-size="24" fill="#245b96" font-weight="700" text-anchor="start">agl-shell-grpc-server</text>
+<text x="391.5" y="1045.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">window-management-rpc</text>
+<text x="391.5" y="1077.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">agl-shell-activator</text>
+<rect x="383.5" y="1110" width="271" height="116" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="403.5" y="1144.0" font-size="24" fill="#245b96" font-weight="700" text-anchor="start">Graphics stack</text>
+<text x="403.5" y="1177.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">EGL, GLES, GBM, libdrm</text>
+<text x="403.5" y="1209.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Vulkan, libdlmclient</text>
+<rect x="802" y="850" width="310" height="112" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="822" y="882.0" font-size="24" fill="#68469b" font-weight="700" text-anchor="start">PipeWire</text>
+<text x="822" y="915.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">pipewiresink, pipewiresrc</text>
+<text x="822" y="947.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">ALSA and BlueZ SPA plugins</text>
+<rect x="854" y="980" width="206" height="112" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="874" y="1044.0" font-size="24" fill="#68469b" font-weight="700" text-anchor="start">WirePlumber</text>
+<rect x="799.5" y="1110" width="315" height="116" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="819.5" y="1144.0" font-size="24" fill="#68469b" font-weight="700" text-anchor="start">MPD, GStreamer, ALSA</text>
+<text x="819.5" y="1177.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">pipewire-alsa, BlueZ</text>
+<text x="819.5" y="1209.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">mpris-proxy</text>
+<rect x="1228" y="850" width="334" height="112" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1248" y="882.0" font-size="24" fill="#a14c19" font-weight="700" text-anchor="start">kuksa-can-provider</text>
+<text x="1248" y="915.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">dbcfeeder.py, agl-vcar.dbc</text>
+<text x="1248" y="947.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">VSS mapping</text>
+<rect x="1209.5" y="980" width="371" height="112" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1229.5" y="1012.0" font-size="24" fill="#a14c19" font-weight="700" text-anchor="start">CAN interfaces</text>
+<text x="1229.5" y="1045.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">can-dev-helper, systemd-networkd</text>
+<text x="1229.5" y="1077.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">SocketCAN, vcan</text>
+<rect x="1253.5" y="1110" width="283" height="116" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1273.5" y="1144.0" font-size="24" fill="#a14c19" font-weight="700" text-anchor="start">Device services</text>
+<text x="1273.5" y="1177.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">gpsd, GeoClue2, UDisks2</text>
+<text x="1273.5" y="1209.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">automount, V4L2</text>
+<rect x="1688.5" y="850" width="299" height="112" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1708.5" y="898.0" font-size="24" fill="#006e6b" font-weight="700" text-anchor="start">applaunchd</text>
+<text x="1708.5" y="931.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">gRPC, system D-Bus, Polkit</text>
+<rect x="1701.5" y="980" width="273" height="112" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1721.5" y="1012.0" font-size="24" fill="#006e6b" font-weight="700" text-anchor="start">systemd</text>
+<text x="1721.5" y="1045.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">agl-app@.service</text>
+<text x="1721.5" y="1077.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">agl-app-flutter@.service</text>
+<rect x="1670.5" y="1110" width="335" height="116" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1690.5" y="1144.0" font-size="24" fill="#006e6b" font-weight="700" text-anchor="start">Connectivity and access</text>
+<text x="1690.5" y="1177.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">ConnMan, BlueZ, oFono</text>
+<text x="1690.5" y="1209.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">SELinux, seatd, libseat</text>
+</g>
+<g id="kernel">
+<rect x="24" y="1302" width="2054.0" height="174" rx="12" fill="#c8daeb" stroke="#8ba6be" stroke-width="2" />
+<rect x="24" y="1302" width="278" height="174" rx="12" fill="#132d43" stroke="none" stroke-width="2" />
+<text x="44" y="1399.0" font-size="27" fill="white" font-weight="700" text-anchor="start">Linux kernel</text>
+<rect x="381" y="1318" width="276" height="142" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="401" y="1365.0" font-size="24" fill="#245b96" font-weight="700" text-anchor="start">Graphics and input</text>
+<text x="401" y="1398.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">DRM / KMS, GPU drivers</text>
+<text x="401" y="1430.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">evdev, HID, I²C, USB</text>
+<rect x="806" y="1318" width="302" height="142" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="826" y="1365.0" font-size="24" fill="#68469b" font-weight="700" text-anchor="start">Audio and Bluetooth</text>
+<text x="826" y="1398.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">ALSA / ASoC, PCM, mixer</text>
+<text x="826" y="1430.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Bluetooth stack, USB audio</text>
+<rect x="1215.5" y="1318" width="359" height="142" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1235.5" y="1365.0" font-size="24" fill="#a14c19" font-weight="700" text-anchor="start">SocketCAN and device I/O</text>
+<text x="1235.5" y="1398.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">CAN_RAW, vcan, can0</text>
+<text x="1235.5" y="1430.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">V4L2 / UVC, UART, sysfs LEDs</text>
+<rect x="1627.5" y="1318" width="421" height="142" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1647.5" y="1365.0" font-size="21.3" fill="#006e6b" font-weight="700" text-anchor="start">Processes, networking and storage</text>
+<text x="1647.5" y="1398.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Scheduler, cgroups, namespaces</text>
+<text x="1647.5" y="1430.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">TCP/IP, Unix sockets, VFS, SELinux</text>
+</g>
+<g id="hardware">
+<rect x="24" y="1536" width="2054.0" height="160" rx="12" fill="#d6e4f0" stroke="#8ba6be" stroke-width="2" />
+<rect x="24" y="1536" width="278" height="160" rx="12" fill="#132d43" stroke="none" stroke-width="2" />
+<text x="44" y="1626.0" font-size="27" fill="white" font-weight="700" text-anchor="start">Hardware</text>
+<rect x="386.5" y="1552" width="265" height="128" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="406.5" y="1592.0" font-size="24" fill="#245b96" font-weight="700" text-anchor="start">Display and input</text>
+<text x="406.5" y="1625.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">GPU, display</text>
+<text x="406.5" y="1657.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Touchscreen, keyboard</text>
+<rect x="751.5" y="1552" width="411" height="128" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="771.5" y="1592.0" font-size="24" fill="#68469b" font-weight="700" text-anchor="start">Audio and radio</text>
+<text x="771.5" y="1625.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Sound devices, speakers, microphones</text>
+<text x="771.5" y="1657.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Bluetooth devices, USB / I²C tuners</text>
+<rect x="1219.5" y="1552" width="351" height="128" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1239.5" y="1592.0" font-size="24" fill="#a14c19" font-weight="700" text-anchor="start">Vehicle and sensors</text>
+<text x="1239.5" y="1625.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">CAN interface, ECUs, vehicle bus</text>
+<text x="1239.5" y="1657.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Cameras, GPS, LEDs</text>
+<rect x="1656" y="1552" width="364" height="128" rx="14" fill="white" stroke="#c4d4e0" stroke-width="2" />
+<text x="1676" y="1592.0" font-size="24" fill="#006e6b" font-weight="700" text-anchor="start">Compute and connectivity</text>
+<text x="1676" y="1625.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">CPU, RAM, storage</text>
+<text x="1676" y="1657.0" font-size="20" fill="#132d43" font-weight="400" text-anchor="start">Ethernet, Wi-Fi, USB</text>
+</g>
+<path d="M519 264 L519 316" fill="none" stroke="#245b96" stroke-width="3.4" marker-end="url(#a0)" marker-start="url(#a0)" />
+<path d="M519 1460 L519 1552" fill="none" stroke="#245b96" stroke-width="3.4" marker-end="url(#a0)" marker-start="url(#a0)" />
+<path d="M957 264 L957 316" fill="none" stroke="#68469b" stroke-width="3.4" marker-end="url(#a3)" marker-start="url(#a3)" />
+<path d="M957 1460 L957 1552" fill="none" stroke="#68469b" stroke-width="3.4" marker-end="url(#a3)" marker-start="url(#a3)" />
+<path d="M1395 264 L1395 316" fill="none" stroke="#a14c19" stroke-width="3.4" marker-end="url(#a2)" marker-start="url(#a2)" />
+<path d="M1395 1460 L1395 1552" fill="none" stroke="#a14c19" stroke-width="3.4" marker-end="url(#a2)" marker-start="url(#a2)" />
+<path d="M1838 264 L1838 316" fill="none" stroke="#006e6b" stroke-width="3.4" marker-end="url(#a1)" marker-start="url(#a1)" />
+<path d="M1838 1460 L1838 1552" fill="none" stroke="#006e6b" stroke-width="3.4" marker-end="url(#a1)" marker-start="url(#a1)" />
+<path d="M519 264 L1838 264" fill="none" stroke="#7f94a5" stroke-width="3" />
+<path d="M519 226 L519 264" fill="none" stroke="#425f73" stroke-width="3.4" marker-end="url(#a4)" />
+<path d="M957 226 L957 264" fill="none" stroke="#425f73" stroke-width="3.4" marker-end="url(#a4)" />
+<path d="M1395 226 L1395 264" fill="none" stroke="#425f73" stroke-width="3.4" marker-end="url(#a4)" />
+<path d="M1838 226 L1838 264" fill="none" stroke="#425f73" stroke-width="3.4" marker-end="url(#a4)" />
+<path d="M519 1226 L519 1318" fill="none" stroke="#245b96" stroke-width="3.4" marker-end="url(#a0)" marker-start="url(#a0)" />
+<path d="M957 1226 L957 1318" fill="none" stroke="#68469b" stroke-width="3.4" marker-end="url(#a3)" marker-start="url(#a3)" />
+<path d="M1838 1226 L1838 1318" fill="none" stroke="#006e6b" stroke-width="3.4" marker-end="url(#a1)" marker-start="url(#a1)" />
+<path d="M519 470 L519 850" fill="none" stroke="#245b96" stroke-width="3.4" marker-end="url(#a0)" marker-start="url(#a0)" />
+<path d="M387 470 L387 802 L314 802 L314 1168 L383.5 1168" fill="none" stroke="#245b96" stroke-width="3.4" marker-end="url(#a0)" marker-start="url(#a0)" />
+<path d="M356 902 L322 902 L322 1140 L383.5 1140" fill="none" stroke="#245b96" stroke-width="3.4" marker-end="url(#a0)" marker-start="url(#a0)" />
+<path d="M519 980 L519 962" fill="none" stroke="#245b96" stroke-width="3.4" marker-end="url(#a0)" stroke-dasharray="9 6" />
+<path d="M957 470 L957 562" fill="none" stroke="#68469b" stroke-width="3.4" marker-end="url(#a3)" stroke-dasharray="9 6" />
+<path d="M831 470 L831 500 L724 500 L724 888 L802 888" fill="none" stroke="#68469b" stroke-width="3.4" marker-end="url(#a3)" />
+<path d="M853 650 L853 659 L733 659 L733 923 L802 923" fill="none" stroke="#68469b" stroke-width="3.4" marker-end="url(#a3)" />
+<path d="M957 758 L957 850" fill="none" stroke="#68469b" stroke-width="3.4" marker-end="url(#a3)" stroke-dasharray="9 6" />
+<path d="M957 980 L957 962" fill="none" stroke="#68469b" stroke-width="3.4" marker-end="url(#a3)" stroke-dasharray="9 6" />
+<path d="M1114.5 1168 L1174 1168 L1174 926 L1112 926" fill="none" stroke="#68469b" stroke-width="3.4" marker-end="url(#a3)" />
+<path d="M1395 470 L1395 562" fill="none" stroke="#a14c19" stroke-width="3.4" marker-end="url(#a2)" marker-start="url(#a2)" />
+<path d="M1238 614 L1191 614 L1191 736 L1244 736" fill="none" stroke="#a14c19" stroke-width="3.4" marker-end="url(#a2)" marker-start="url(#a2)" />
+<path d="M1238 580 L1170 580 L1170 714 L1118 714" fill="none" stroke="#a14c19" stroke-width="3.4" marker-end="url(#a2)" marker-start="url(#a2)" />
+<path d="M1395 626 L1395 642" fill="none" stroke="#a14c19" stroke-width="1.6" marker-end="url(#a2)" marker-start="url(#a2)" />
+<path d="M1523 850 L1523 793 L1596 793 L1596 581 L1552 581" fill="none" stroke="#a14c19" stroke-width="3.4" marker-end="url(#a2)" />
+<path d="M1395 980 L1395 962" fill="none" stroke="#a14c19" stroke-width="3.4" marker-end="url(#a2)" stroke-dasharray="9 6" />
+<path d="M1295 758 L1295 792 L1198 792 L1198 1272 L1295 1272 L1295 1318" fill="none" stroke="#a14c19" stroke-width="3.4" marker-end="url(#a2)" />
+<path d="M1497 1318 L1497 1272 L1610 1272 L1610 906 L1562 906" fill="none" stroke="#a14c19" stroke-width="3.4" marker-end="url(#a2)" />
+<path d="M1838 470 L1838 562" fill="none" stroke="#006e6b" stroke-width="3.4" marker-end="url(#a1)" marker-start="url(#a1)" />
+<path d="M1964 470 L1964 500 L2064 500 L2064 900 L1987.5 900" fill="none" stroke="#006e6b" stroke-width="3.4" marker-end="url(#a1)" marker-start="url(#a1)" stroke-dasharray="9 6" />
+<path d="M1838 962 L1838 980" fill="none" stroke="#006e6b" stroke-width="3.4" marker-end="url(#a1)" stroke-dasharray="9 6" />
+<path d="M651 470 L651 802 L716 802 L716 1036 L666.5 1036" fill="none" stroke="#245b96" stroke-width="3.4" marker-end="url(#a0)" stroke-dasharray="9 6" />
+</g></svg>

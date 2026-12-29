@@ -5,10 +5,13 @@ nav:
       - organization/index.md
   - Introduction:
       - introduction/index.md
-  - Vehicle Controller:
+  - Base platform for Vehicle Controller:
       - vehicle-controller/index.md
       - Distributed System:
           - vehicle-controller/distributed/index.md
+          - AGL Distribution:
+              - vehicle-controller/distributed/agl-distribution/index.md
+              - vehicle-controller/distributed/agl-distribution/architecture.md
       - Small Integrated System:
           - vehicle-controller/small-integrated/index.md
       - Large Integrated System:
@@ -42,6 +45,14 @@ headings:
     - "# Base platform for Vehicle Controller"
   vehicle-controller/distributed/index.md:
     - "# Distributed system"
+    - "## AGL Distribution"
+  vehicle-controller/distributed/agl-distribution/index.md:
+    - "# AGL Distribution"
+    - "## AGL distribution assets"
+  vehicle-controller/distributed/agl-distribution/architecture.md:
+    - "# Architecture"
+    - "## Basic architecture"
+    - "## Lean architecture"
   vehicle-controller/small-integrated/index.md:
     - "# Small-scale integrated system"
   vehicle-controller/large-integrated/index.md:

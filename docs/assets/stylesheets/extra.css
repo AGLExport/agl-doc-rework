@@ -36,8 +36,32 @@
   outline: 2px solid currentColor;
   outline-offset: 3px;
 }
-.md-typeset h1 { font-weight: 700; letter-spacing: -.025em; }
-.md-typeset h2 { font-weight: 650; }
+/* Increase Material's default article heading sizes by 25%. */
+.md-content__inner.md-typeset :is(h1, h2, h3, h4, h5) { font-weight: 700; }
+.md-content__inner.md-typeset h1 { font-size: 2.5em; letter-spacing: -.025em; }
+.md-content__inner.md-typeset h2 { font-size: 1.953125em; }
+.md-content__inner.md-typeset h3 { font-size: 1.5625em; }
+.md-content__inner.md-typeset h4 { font-size: 1.25em; }
+.md-content__inner.md-typeset h5 { font-size: 1em; }
+/* Keep linked figures close to their numbered captions. */
+.md-typeset p:has(> a:only-child > img):has(+ p > strong:first-child + em) {
+  margin-bottom: 0;
+}
+.md-typeset p:has(> a:only-child > img):has(+ p > strong:first-child + em) img {
+  display: block;
+}
+.md-typeset p:has(> a:only-child > img) + p:has(> strong:first-child + em) {
+  margin-top: 0;
+  line-height: 1.2;
+}
+/* Material wraps tables for horizontal scrolling after the page loads. */
+.md-typeset p:has(> strong:first-child + em):has(+ :is(table, .md-typeset__scrollwrap)) {
+  margin-bottom: 0;
+  line-height: 1.2;
+}
+.md-typeset p:has(> strong:first-child + em) + :is(table, .md-typeset__scrollwrap) {
+  margin-top: 0;
+}
 .md-typeset .agl-branches {
   --agl-link: #075db3;
   --agl-link-visited: #713da1;

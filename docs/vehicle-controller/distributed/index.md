@@ -1,6 +1,14 @@
 # Distributed system
 
-<img src="../../common/image/agl-ivi.png" alt="AGL IVI." width="300">   <img src="../../common/image/agl-ic.png" alt="AGL IC." width="300">
+![Distributed system](image/traditional-distributed-agl.svg){ width="600" }
 
-AGL develops and provides a Linux distribution for automotive systems. It focuses on a standalone system built on a single Linux kernel and userland. Deploy it on an individual ECU, or connect several such systems across a vehicle network. Each deployment runs the software selected for its vehicle role and exchanges data through the configured interfaces.
+AGL develops and provides a Linux distribution for distributed vehicle architectures. It focuses on standalone systems built on a single Linux kernel and userland.
 
+## AGL Distribution
+
+The AGL distribution provides the software stack that developers use to build a base platform for Linux-based automotive systems.
+The AGL project evaluates and selects open-source software suited to automotive use and combines it with software developed by the AGL community.
+
+The AGL distribution includes components with different levels of maturity such as including production-ready, near-production, experimental, incubating, and demo-only software components.
+
+For more details about the AGL distribution, see the [AGL Distribution](agl-distribution/index.md) section.

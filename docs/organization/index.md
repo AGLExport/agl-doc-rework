@@ -12,10 +12,16 @@ Adopting a shared platform across the industry reduces fragmentation
 and allows automakers and suppliers to reuse the same code base, which
 leads to rapid innovation and faster time-to-market for new products.
 
-AGL is a Linux Foundation project and its goals are as follows:
+AGL is a Linux Foundation project. The Advisory Board and Steering Committee
+oversee the project. The System Architecture Team leads the technical work,
+defines the overall architecture, and oversees the implementation of AGL's
+reference hardware and software.
+
+AGL has four goals.
 
 * Build a single platform for the entire industry
-* Develop 70 to 80% of the starting point for a production project
+* Provide 70–80% of the software needed to start a production in-vehicle
+  infotainment (IVI) project through the AGL Unified Code Base (UCB)
 * Reduce fragmentation by combining the best of open source
 * Develop an ecosystem of developers, suppliers, and expertise
   that all use a single platform
@@ -29,15 +35,38 @@ page.
 
 ## Participate
 
-The AGL community is diverse and supportive. Anyone can join the mailing list, participate in Zoom meetings, or contribute to any of our projects at any time. You can become an active community member that contributes feedback, ideas, suggestions, bugs and documentation.
+Anyone can join community discussions, share feedback, report bugs, or
+contribute code and documentation.
 
 ### Communications
 
-AGL uses [groups.io](https://lists.automotivelinux.org/g/agl-main) for communication. The AGL technical community uses the AGL Developer Community mail list. The [agl-dev-community on groups.io contains](https://lists.automotivelinux.org/g/agl-dev-community) a vast [archive](https://lists.automotivelinux.org/g/agl-dev-community/topics) of publicly viewable messages and content. Please [subscribe](https://lists.automotivelinux.org/g/agl-dev-community) to the mail for developer questions, general issues, etc. This is where most of the AGL developer discussions occur. If you need help with something, do not hesitate to post your questions to this list, the AGL Community will help you!
+AGL hosts its [mailing lists](https://lists.automotivelinux.org/g/agl-main)
+on Groups.io.
+
+- **Ask a question**  
+  Join the [AGL Discord server](https://discord.gg/bj9NMjxJUw) to ask
+  questions about AGL development or get help with troubleshooting.
+- **Report a bug**  
+  Check [Jira](https://lf-automotivelinux.atlassian.net/jira/projects)
+  for an existing report. If you find none, open an issue in the AGL
+  Development (SPEC) project and include steps to reproduce the problem.
+- **Contribute code or documentation**  
+  Get a [Linux Foundation ID](https://docs.automotivelinux.org/en/master/07_How_To_Contribute/01_Getting_Linux_Foundation_account/)
+  and submit your changes for review through [Gerrit](https://gerrit.automotivelinux.org/).
 
 ### Recurring Meetings
 
-We have a weekly developer meeting and a number of other recurring Expert Group meetings that everyone is invited to participate in. The complete list of meetings and their information is available on AGL [Google Calendar](https://lists.automotivelinux.org/g/agl-dev-community/calendar). You can subscribe to AGL [Google Calendar](https://lists.automotivelinux.org/g/agl-dev-community/calendar) by logging to your LF account and clicking subscribe to calendar button at the bottom of AGL [Google Calendar](https://lists.automotivelinux.org/g/agl-dev-community/calendar) page.
+AGL Expert Groups bring community members together to work on specific
+topics, such as instrument clusters and software-defined vehicles.
+Visit [AGL Confluence](https://lf-automotivelinux.atlassian.net/wiki/spaces/HOME/overview)
+to find each group's project information and meeting notes.
+
+Everyone is welcome to join the weekly developer call and recurring Expert
+Group meetings. Check the [AGL community calendar](https://lists.automotivelinux.org/g/agl-dev-community/calendar)
+for upcoming meetings.
+
+The [Weekly Developer Call](https://lf-automotivelinux.atlassian.net/wiki/spaces/HOME/pages/1470889991)
+page provides Zoom joining instructions, cancellation notices, and meeting notes.
 
 ### Discord
 
@@ -54,11 +83,11 @@ AGL uses variety of Platforms for different purposes.
 
 - [Website](https://www.automotivelinux.org/)
 
-- [Twitter]( https://twitter.com/autogradelinux)
+- [X](https://x.com/autogradelinux)
 
 - [LinkedIn](https://www.linkedin.com/company/automotive-grade-linux/)
 
-- [Youtube](https://www.youtube.com/channel/UC1axavgir413w00rwBHPAtQ)
+- [YouTube](https://www.youtube.com/channel/UC1axavgir413w00rwBHPAtQ)
 
 ### Developers
 

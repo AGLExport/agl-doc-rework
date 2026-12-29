@@ -15,11 +15,11 @@ Vehicle electrical/electronic (E/E) architecture determines where software runs 
 
 In a traditional distributed design, individual electronic control units (ECUs) handle specific functions and exchange data over vehicle networks. Adding features can add controllers and connections, increasing the work needed to coordinate software across the vehicle.
 
-[![Traditional distributed architecture: separate function-specific ECUs connected through a vehicle network.](image/traditional-distributed.svg)](image/traditional-distributed.svg)
+[![Traditional distributed architecture](image/traditional-distributed.svg)](image/traditional-distributed.svg)
 
-*Figure 1. Traditional Distributed Architecture.*
+**Figure 1.** *Traditional Distributed Architecture.*
 
-Functions run on separate ECUs that communicate over the vehicle network. The diagram shows logical connections. ECU locations and wiring routes vary by vehicle.
+Functions run on separate ECUs that communicate over the vehicle network. **Figure 1** shows logical connections. ECU locations and wiring routes vary by vehicle.
 
 AGL's [Distributed system](../vehicle-controller/distributed/index.md) mainly focuses on this architecture. Each standalone deployment supplies one Linux kernel and userland for its selected role, and several deployments can exchange vehicle data.
 
@@ -27,11 +27,11 @@ AGL's [Distributed system](../vehicle-controller/distributed/index.md) mainly fo
 
 A domain design groups related functions on a shared controller. The cockpit controller runs software for in-vehicle infotainment (IVI), the instrument cluster, and other cockpit functions. The body controller manages doors, lighting, and other body functions. The advanced driver assistance systems (ADAS) controller supports lane keeping, collision warning, and other driver assistance functions. The controllers exchange data over the vehicle backbone.
 
-[![Three controllers share a vehicle backbone. Examples of their functions include IVI and the instrument cluster for the cockpit controller, doors and lighting for the body controller, and lane keeping and collision warning for the ADAS controller.](image/domain.svg)](image/domain.svg)
+[![Domain architecture](image/domain.svg)](image/domain.svg)
 
-*Figure 2. Domain architecture.*
+**Figure 2.** *Domain architecture.*
 
-Each domain controller groups related functions. The diagram shows two examples per controller.
+**Figure 2** shows that the three controllers share a vehicle backbone. Examples of their functions include IVI and the instrument cluster for the cockpit controller, doors and lighting for the body controller, and lane keeping and collision warning for the ADAS controller.
 
 AGL's [Small-scale integrated system](../vehicle-controller/small-integrated/index.md) mainly focuses on this architecture. Container integration or KVM can combine two or more features, such as IVI and Instrument Cluster, on shared computing resources.
 
@@ -39,9 +39,11 @@ AGL's [Small-scale integrated system](../vehicle-controller/small-integrated/ind
 
 A central/zone design combines central computing with controllers organized by physical location. Zone controllers connect nearby sensors and actuators to the vehicle network; central computers host consolidated workloads. This separates local device connections from software placement and can reduce wiring complexity.
 
-[![Central and zonal architecture: central computing connects to physical zone controllers, which connect to nearby sensors and actuators.](image/central-zone.svg)](image/central-zone.svg)
+[![Central/Zone architecture](image/central-zone.svg)](image/central-zone.svg)
 
-*Figure 3. Central/Zone architecture.*
+**Figure 3.** *Central/Zone architecture.*
+
+**Figure 3** shows a central and zonal architecture: a central computing unit connects to physical zone controllers, which connect to nearby sensors and actuators.
 
 Central computing hosts workloads while zones organize local device connections. Each front zone connects a camera and a headlamp, while the rear zone connects a parking sensor and a tailgate lock.
 
@@ -58,7 +60,7 @@ Device Edge computing moves some processing closer to the data source, into the 
 
 [![Conceptual end-to-end vehicle data processing: a vehicle device edge sends selected data through a cellular network and optional network edge to cloud services; collection policies and models return to the vehicle.](image/e2e-vehicle-data-processing.svg)](image/e2e-vehicle-data-processing.svg)
 
-*Figure 4. Vehicle data processing.*
+**Figure 4.** *Vehicle data processing.*
 
 A conceptual vehicle-to-cloud processing path. The network edge is optional; the figure describes processing placement rather than a specific AGL deployment.
 

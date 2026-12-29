@@ -16,7 +16,7 @@ If you find any errors or inaccuracies in the documentation, please file a Jira 
 - **[Introduction](organization/index.md)**  
   Background of AGL: Vehicle architecture and other automotive trends.
 
-- **[Vehicle Controller](organization/index.md)**  
+- **[Vehicle Controller](vehicle-controller/index.md)**  
   Top level guide for various AGL systems.
 
     - **[Distributed System](vehicle-controller/distributed/index.md)**  
