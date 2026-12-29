@@ -42,11 +42,12 @@
   --agl-link: #075db3;
   --agl-link-visited: #713da1;
   --agl-link-active: #003e80;
-  margin-top: 2rem;
+  margin: 0 0 3rem;
   padding: .75rem 1rem;
-  border: 2px solid #8796aa;
-  border-radius: .4rem;
-  background: #fff;
+  border: none;
+  border-radius: 0;
+  box-shadow: 0 4px 12px rgba(24, 43, 69, .18);
+  background: #e8f6ff;
   color: #182b45;
 }
 .md-typeset .agl-branches ul {
@@ -59,7 +60,7 @@
 }
 .md-typeset .agl-branches li {
   margin: 0;
-  font-weight: 700;
+  font-weight: normal;
   overflow-wrap: anywhere;
 }
 .md-typeset .agl-branches a {

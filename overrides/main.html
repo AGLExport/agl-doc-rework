@@ -5,7 +5,6 @@
 {% endblock %}
 
 {% block content %}
-  {{ super() }}
   {% if page.is_homepage and config.extra.published_branches %}
     <nav class="agl-branches" aria-label="Documentation branches">
       <strong>Documentation branches</strong>
@@ -15,11 +14,12 @@
             {% if branch.path %}
               <a href="{{ branch.path | e }}">{{ branch.name | e }}</a>
             {% else %}
-              <span aria-current="page">{{ branch.name | e }} (current)</span>
+              <span aria-current="page">{{ branch.name | e }}</span>
             {% endif %}
           </li>
         {% endfor %}
       </ul>
     </nav>
   {% endif %}
+  {{ super() }}
 {% endblock %}
