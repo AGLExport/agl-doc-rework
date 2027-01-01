@@ -8,8 +8,8 @@ theme:
   name: material
   language: en
   custom_dir: overrides
-  logo: images/agl.png
-  favicon: images/agl.png
+  logo: common/image/agl.png
+  favicon: common/image/agl.png
   font: false
   features:
   - navigation.sections

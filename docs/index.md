@@ -21,15 +21,17 @@ If you find any errors or inaccuracies in the documentation, please file a Jira 
 
     - **[Distributed System](vehicle-controller/distributed/index.md)**  
       Standalone AGL-based systems such as IVI (In-Vehicle Infotainment) systems, instrument clusters, and other vehicle systems.  
-      <img src="./common/image/agl-ivi.png" alt="AGL IVI." width="100">   <img src="./common/image/agl-ic.png" alt="AGL IC." width="100">
+      ![AGL IVI Logo](common/image/agl-ivi.png){ width="100" }  ![AGL IC Logo](common/image/agl-ic.png){ width="100" }
+
+        - [Build AGL Distribution](vehicle-controller/distributed/agl-distribution/build/index.md) to build and run an IVI or instrument cluster demo.
 
     - **[Small Integrated System](vehicle-controller/small-integrated/index.md)**  
       An AGL base platform for small-scale integrated systems such as cockpit domain controllers.  
-      <img src="./common/image/container-integ.png" alt="Container integration." width="100">   <img src="./common/image/kvmbanner.png" alt="KVM integration." width="100">
+      ![AGL container Logo](common/image/container-integ.png){ width="100" }  ![AGL KVM Logo](common/image/kvmbanner.png){ width="100" }
 
     - **[Large Integrated System](vehicle-controller/large-integrated/index.md)**  
       The AGL SoDeV platform for large-scale integrated systems such as high-performance computing (HPC)-based central controllers.  
-      <img src="./common/image/sodev.png" alt="SoDeV" width="100">
+      ![AGL SoDeV Logo](common/image/sodev.png){ width="100" }
 
 - [Guides](guides/index.md)
     - [Local preview](guides/local-preview/index.md)

@@ -2,6 +2,8 @@
 
 <img src="../../../common/image/agl-ivi.png" alt="AGL IVI." width="300">   <img src="../../../common/image/agl-ic.png" alt="AGL IC." width="300">   <img src="../../../common/image/agl-gw.png" alt="AGL IC." width="300">
 
+To build a demo from source, follow [Build AGL Distribution](build/index.md).
+
 ## AGL distribution assets
 
 The AGL distribution provides two profiles:

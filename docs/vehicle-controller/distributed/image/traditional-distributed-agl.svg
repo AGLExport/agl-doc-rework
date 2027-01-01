@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 750" width="1200" height="750" role="img" aria-labelledby="title description">
   <title id="title">Traditional distributed vehicle architecture with AGL</title>
   <desc id="description">Six separate electronic control units for infotainment, instrumentation, body control, driver assistance, powertrain and gateway functions share a vehicle network. AGL is shown on the IVI, instrument cluster and gateway ECUs. The car is illustrative and the connections show logical topology.</desc>
-  <metadata>Function icons adapted from Font Awesome Free 7.1.0 by Fonticons, Inc. Copyright 2025 Fonticons, Inc. https://fontawesome.com/ — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — car-side, camera and gears resized and recolored. The AGL mark adapts the gauge from docs/images/agl.png with a light outline.</metadata>
+  <metadata>Function icons adapted from Font Awesome Free 7.1.0 by Fonticons, Inc. Copyright 2025 Fonticons, Inc. https://fontawesome.com/ — CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ — car-side, camera and gears resized and recolored. The AGL mark adapts the gauge from docs/common/image/agl.png with a light outline.</metadata>
   <defs>
     <radialGradient id="back">
       <stop stop-color="#204761"/><stop offset="1" stop-color="#081626"/>

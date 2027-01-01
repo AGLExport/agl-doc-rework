@@ -28,7 +28,7 @@ nav:
 Add sections to the existing `nav` list. Use paths relative to `docs/` in
 the configuration and relative to the current file in Markdown. For example,
 from `guides/local-preview/serve.md`, use `[Setup](setup.md)` for a sibling,
-`[Guides](../index.md)` for the parent section, and `../../images/agl.png`
+`[Guides](../index.md)` for the parent section, and `../../common/image/agl.png`
 for a shared image.
 
 [Back to the table of contents](index.md)

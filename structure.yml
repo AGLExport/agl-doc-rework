@@ -12,6 +12,15 @@ nav:
           - AGL Distribution:
               - vehicle-controller/distributed/agl-distribution/index.md
               - vehicle-controller/distributed/agl-distribution/architecture.md
+              - vehicle-controller/distributed/agl-distribution/demo-catalog.md
+              - Build AGL Distribution:
+                  - vehicle-controller/distributed/agl-distribution/build/index.md
+                  - Basic AGL system:
+                      - vehicle-controller/distributed/agl-distribution/build/basic/index.md
+                      - vehicle-controller/distributed/agl-distribution/build/basic/setup.md
+                      - vehicle-controller/distributed/agl-distribution/build/basic/image/index.md
+                      - vehicle-controller/distributed/agl-distribution/build/basic/reference/ivi/index.md
+                      - vehicle-controller/distributed/agl-distribution/build/basic/deploy.md
       - Small Integrated System:
           - vehicle-controller/small-integrated/index.md
       - Large Integrated System:
@@ -64,6 +73,27 @@ headings:
     - "# Architecture"
     - "## Basic architecture"
     - "## Lean architecture"
+  vehicle-controller/distributed/agl-distribution/demo-catalog.md:
+    - "# Demo Catalog"
+    - "## AGL distribution assets"
+  vehicle-controller/distributed/agl-distribution/build/index.md:
+    - "# Build AGL Distribution"
+    - "## Basic AGL system"
+  vehicle-controller/distributed/agl-distribution/build/basic/index.md:
+    - "# Basic AGL system"
+  vehicle-controller/distributed/agl-distribution/build/basic/setup.md:
+    - "# Setup build environment"
+  vehicle-controller/distributed/agl-distribution/build/basic/image/index.md:
+    - "# Build target image"
+  vehicle-controller/distributed/agl-distribution/build/basic/deploy.md:
+    - "# Deploy to board"
+    - "## Verify the running system"
+  vehicle-controller/distributed/agl-distribution/build/basic/reference/ivi/index.md:
+    - "# In-Vehicle Infotainment"
+    - "## Flutter IVI demo"
+    - "## Qt IVI demo"
+    - "## IVI-based Flutter Cluster"
+    - "## Deploy and verify the image"
   vehicle-controller/small-integrated/index.md:
     - "# Small-scale integrated system"
   vehicle-controller/large-integrated/index.md:
