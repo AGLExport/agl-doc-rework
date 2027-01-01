@@ -14,7 +14,7 @@ Read [structure.yml](structure.yml) before editing documentation. It defines the
 
 - For content edits, preserve all paths, navigation entries, and H1 and H2 headings. You may add, edit, reorder, or remove H3 through H6 headings.
 - Only change the structure when the user explicitly requests a structural change. If the requested content has no suitable location, propose a location and ask before creating it.
-- For an authorized change, update `structure.yml` first. Keep `nav` exclusively in `structure.yml`. Update the affected files and links, and synchronize the table of contents in `docs/index.md`. Put each section's `index.md` first. Use one H1 per page.
+- For an authorized change, update `structure.yml` first. Keep `nav` exclusively in `structure.yml`. Update the affected files and links, and synchronize the table of contents in `docs/index.md`. Put each section's `index.md` first. Use one H1 per page unless `structure.yml` defines an H2 as the first heading of a subsection.
 - Use numbered lists for procedures and fenced code blocks for commands.
 
 ## Validation

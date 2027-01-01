@@ -1,6 +1,6 @@
 # AGL Documentation
 
-See the [home page](docs/index.md) and [contributor guide](docs/contributing.md).
+See the [home page](docs/index.md) and [contributor guide](contributing.md).
 
 The site uses Material for MkDocs. Define navigation and H1 and H2 headings in `structure.yml` only.
 MkDocs loads navigation through `hooks/site.py`. Configure

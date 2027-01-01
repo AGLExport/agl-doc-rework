@@ -26,6 +26,16 @@ nav:
           - Run the preview server: guides/local-preview/serve.md
   - Community standard:
       - community-standard/index.md
+      - Contribution guide:
+          - community-standard/contributing/index.md
+          - community-standard/contributing/general-guidelines.md
+          - community-standard/contributing/make-account.md
+          - community-standard/contributing/code-guidelines.md
+          - community-standard/contributing/work-with-gerrit.md
+          - community-standard/contributing/review-changes.md
+          - community-standard/contributing/track-work-in-jira.md
+          - community-standard/contributing/ai-coding-assistants.md
+          - community-standard/contributing/checklist.md
 
 # List H1 and H2 headings in document order. H3 through H6 are unrestricted.
 headings:
@@ -68,6 +78,25 @@ headings:
     - "# Set up Python"
   guides/local-preview/serve.md:
     - "# Run the preview server"
-  contributing.md:
-    - "# How to add a documentation page"
-    - "## Organize pages in subdirectories"
+  community-standard/index.md:
+    - "# Community standard"
+  community-standard/contributing/index.md:
+    - "# Contribution guide"
+    - "## Propose a code change"
+    - "## Improve the documentation"
+  community-standard/contributing/general-guidelines.md:
+    - "## Contribution guidelines"
+  community-standard/contributing/make-account.md:
+    - "## Make a account"
+  community-standard/contributing/code-guidelines.md:
+    - "## Code contribution guidelines"
+  community-standard/contributing/work-with-gerrit.md:
+    - "## Work with Gerrit"
+  community-standard/contributing/review-changes.md:
+    - "## Review changes"
+  community-standard/contributing/track-work-in-jira.md:
+    - "## Track work in Jira"
+  community-standard/contributing/ai-coding-assistants.md:
+    - "## AI coding assistants"
+  community-standard/contributing/checklist.md:
+    - "## Contribution checklist"

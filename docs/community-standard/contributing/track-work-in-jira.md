@@ -1,12 +1,8 @@
 ---
-title: "Track work in Jira"
-source_path: "07_How_To_Contribute/02_Using_Jira_for_current_work_items.md"
-content_status: adapted
-agl_branch: master
-last_reviewed: '2026-10-10'
+template: subsection.html
 ---
 
-# Track work in Jira
+## Track work in Jira
 
 This document has been created to give further insight into the work in progress
 towards the Automotive Grade Linux architecture based on the community roadmap.
@@ -16,12 +12,12 @@ The requirements for the roadmap are being tracked in
 On this page you will see all the public (and restricted) boards that have been
 created. For example the **Board Name** *CI and Automated Test Expert Group*:
 
-![Jira boards](../../../assets/source/07_How_To_Contribute/images/jira-2.png)
+![Jira boards](image/jira-2.png)
 
 When you click on *CI and Automated Test Expert Group* under **Board name** you
 will be directed to a page that contains the following columns:
 
-![Jira boards](../../../assets/source/07_How_To_Contribute/images/jira-3.png)
+![Jira boards](image/jira-3.png)
 
 The meanings to these columns are as follows:
 

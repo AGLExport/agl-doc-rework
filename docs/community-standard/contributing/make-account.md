@@ -1,24 +1,20 @@
 ---
-title: "Get a Linux Foundation account"
-source_path: "07_How_To_Contribute/01_Getting_Linux_Foundation_account.md"
-content_status: adapted
-agl_branch: master
-last_reviewed: '2026-10-10'
+template: subsection.html
 ---
 
-# Get a Linux Foundation account
+## Make a account
 
 In order to participate in the development of the Automotive Grade Linux
 project, you will need a Linux Foundation account. You will need to use
 your LF ID to access to all the AGL community development tools,
 including [Gerrit](http://gerrit.automotivelinux.org/),
 [Jira](https://jira.automotivelinux.org/) and the
-[Wiki](https://wiki.automotivelinux.org/) (for editing, only).
+[Confluence](https://lf-automotivelinux.atlassian.net/wiki/).
 
-**NOTE:** Further information about Contributing to the AGL Distro
-available at [AGL wiki](https://wiki.automotivelinux.org/agl-distro/contributing).
+When you want to read AGL activity, you don't need account.
 
-## Creating Linux Foundation ID
+
+### Creating Linux Foundation ID
 
  1. Go to the [Linux Foundation ID website](https://identity.linuxfoundation.org/).
 
@@ -37,7 +33,10 @@ available at [AGL wiki](https://wiki.automotivelinux.org/agl-distro/contributing
  6. Access [Gerrit](http://gerrit.automotivelinux.org/) by selecting
  ``Sign In``, and use your new Linux Foundation account ID to sign in.
 
-## Configuring Gerrit to Use SSH
+If you success to gerrit login, you can use Gerrit (review), Jira (edit), and Confluence (edit).
+If you want to submit patch to gerrit, you need to do next section.
+
+### Configuring Gerrit to Use SSH
 
 Gerrit uses SSH to interact with your Git client. If you already have an SSH
 key pair, you can skip the part of this section that explains how to generate one.

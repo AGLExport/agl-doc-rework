@@ -1,18 +1,14 @@
 ---
-title: "Review changes"
-source_path: "07_How_To_Contribute/05_Reviewing_Changes.md"
-content_status: adapted
-agl_branch: master
-last_reviewed: '2026-10-10'
+template: subsection.html
 ---
 
-# Review changes
+## Review changes
 
 1. Click on a link for incoming or outgoing review.
 
 2. The details of the change and its current status are loaded:
 
-      ![review](../../../assets/source/07_How_To_Contribute/images/review.png)
+      ![review](image/review.png)
 
       -  **Status:** Displays the current status of the change.
 

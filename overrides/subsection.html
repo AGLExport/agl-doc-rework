@@ -1,0 +1,11 @@
+{% extends "main.html" %}
+
+{% block content %}
+  {# Material normally inserts an H1 when the source starts with an H2. #}
+  {% include "partials/tags.html" %}
+  {% include "partials/actions.html" %}
+  {{ page.content }}
+  {% include "partials/source-file.html" %}
+  {% include "partials/feedback.html" %}
+  {% include "partials/comments.html" %}
+{% endblock %}

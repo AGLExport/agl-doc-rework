@@ -86,13 +86,15 @@ def validate(root):
             errors.append(f"docs/{path}: file missing")
             continue
         found = headings((docs / path).read_text(encoding="utf-8"))
-        if sum(h.startswith("# ") for h in found) != 1:
-            errors.append(f"{path}: expected exactly one H1")
         if path not in expected:
             errors.append(f"{path}: missing headings definition")
         else:
             # Older definitions may still list subheadings.
             required = [h for h in expected[path] if not re.match(r"^#{3,6} ", h)]
+            # A subsection may start at H2 when the structure explicitly says so.
+            if not required or not required[0].startswith("## "):
+                if sum(h.startswith("# ") for h in found) != 1:
+                    errors.append(f"{path}: expected exactly one H1")
             if found != required:
                 errors.append(f"{path}: expected {required!r}, found {found!r}")
     return errors

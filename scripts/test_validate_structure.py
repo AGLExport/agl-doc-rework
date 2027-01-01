@@ -47,6 +47,14 @@ class StructureTests(unittest.TestCase):
         self.spec.write_text(self.spec.read_text().replace('"## Contents"', '"## Contents", "### Old"'))
         self.assertEqual(validate(self.root), [])
 
+    def test_subsection_starts_with_h2(self):
+        self.spec.write_text(self.spec.read_text().replace('"# Help"', '"## Help"'))
+        page = self.docs / "help.md"
+        page.write_text("## Help\n\n### Tips\n")
+        self.assertEqual(validate(self.root), [])
+        page.write_text("# Help\n")
+        self.assertTrue(validate(self.root))
+
     def test_heading_changes(self):
         for text in ["# Home\n", "# Home\n### Contents", "## Contents\n# Home",
                      "# Home\n## New", "# Home\n# Contents"]:

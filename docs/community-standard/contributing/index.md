@@ -4,25 +4,24 @@ You can participate in AGL through code, documentation, and bug reports. Choose 
 
 ## Propose a code change
 
-Read the [general contribution guidelines](reference/general-guidelines.md) for the development environment, accounts, and the Gerrit change and review workflow.
+Read the [Contribution guidelines](general-guidelines.md) for the development environment, accounts, and the Gerrit change and review workflow.
 
-Identify the version your change targets and use the [contribution checklist](reference/checklist.md) to complete the required checks.
+Identify the version your change targets and use the [contribution checklist](checklist.md) to complete the required checks.
 
 Set up the accounts and tools first, then follow the review workflow:
 
-- [Get a Linux Foundation account](reference/linux-foundation-account.md): create your LF ID and configure Gerrit for SSH.
-- [Code contribution guidelines](reference/code-guidelines.md): requirements for a well-formed change.
-- [Gerrit recommended practices](reference/gerrit-practices.md): commit messages, topic branches, rebasing, and logs.
-- [Review changes](reference/review-changes.md): follow incoming and outgoing reviews in Gerrit.
-- [Track work in Jira](reference/jira.md): follow work items on the community roadmap.
-- [AI coding assistants](reference/ai-coding-assistants.md): rules for contributions made with AI assistance.
+- [Make a account](make-account.md): create your LF ID and configure Gerrit for SSH.
+- [Code contribution guidelines](code-guidelines.md): requirements for a well-formed change.
+- [Work with Gerrit](work-with-gerrit.md): submit and update changes, then explore tips for topics, rebasing, and Git logs.
+- [Review changes](review-changes.md): follow incoming and outgoing reviews in Gerrit.
+- [Track work in Jira](track-work-in-jira.md): follow work items on the community roadmap.
+- [AI coding assistants](ai-coding-assistants.md): rules for contributions made with AI assistance.
 
 ## Improve the documentation
 
-Use [Contribute to the documentation](reference/documentation.md) to edit this GitHub Pages site, preview it with MkDocs and Material, run the structure and link validators, and submit a pull request. For changes intended for the original AGL documentation, follow the [upstream Gerrit workflow](reference/documentation.md#contribute-to-the-original-agl-documentation).
+Use [Contribute to the documentation](https://github.com/AGLExport/agl-doc-rework/) to edit this GitHub Pages site, preview it with MkDocs and Material, run the structure and link validators, and submit a pull request.
 
-When improving a procedure, include its version and environment, prerequisites, a way to check the result, and a link to the next task. These details help readers complete their work.
-
+<!--
 ## Ask a question or report a bug
 
 - For usage or development questions: [Getting help](../../development/troubleshooting/reference/getting-help.md).
@@ -32,3 +31,4 @@ When improving a procedure, include its version and environment, prerequisites, 
 ## Related information
 
 Depending on your task, refer to [Distributed system](../../vehicle-controller/distributed/index.md), [API & configuration](../../vehicle-controller/distributed/agl-distribution/components/index.md), and [Releases & migration](../releases/index.md).
+-->

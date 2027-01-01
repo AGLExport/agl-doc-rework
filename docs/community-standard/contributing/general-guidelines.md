@@ -1,48 +1,43 @@
 ---
-title: Contribution guidelines
-source_path: 07_How_To_Contribute/07_General_Guidelines.md
-content_status: adapted
-agl_branch: master
-last_reviewed: '2026-10-10'
+template: subsection.html
 ---
 
-# Contribution guidelines
+## Contribution guidelines
 
-## Getting help
+### Getting help
 
 If you are looking for something to work on, or need some expert assistance in
-debugging a problem or working out a fix to an issue, our community is always
-eager to help. We hang out on various [developer
-meetings](https://www.automotivelinux.org/developer-meetings/), IRC (#automotive
-on irc.libera.chat) and the [mailing
-lists](https://lists.automotivelinux.org/g/agl-dev-community). We will be glad
-to help. The only silly question is the one you don't ask. Questions are in fact
-a great way to help improve the project as they highlight where our
-documentation could be clearer.
+debugginga problem or working out a fix to an issue, our community is always
+eager to help. We hang out on various [developer meetings](https://www.automotivelinux.org/developer-meetings/),
+[AGL Discord server](https://discord.gg/bj9NMjxJUw) and
+[mailing lists](https://lists.automotivelinux.org/g/agl-dev-community).
+We will be glad to help. The only silly question is the one you don't ask.
+Questions are in fact a great way to help improve the project as they highlight
+where our documentation could be clearer.
 
-## Reporting bugs
+### Reporting bugs
 
 If you are a user and you have found a bug, please submit an issue using
-[JIRA](https://jira.automotivelinux.org/). Before you create a new JIRA issue,
-please try to search the existing items to be sure no one else has previously
-reported it. If it has been previously reported, then you might add a comment
-that you also are interested in seeing the defect fixed.
+[JIRA](https://jira.automotivelinux.org/) AGL Development space. Before you
+create a new JIRA issue, please try to search the existing items to be sure
+no one else has previously reported it. If it has been previously reported,
+then you might add a comment that you also are interested in seeing the
+defect fixed.
 
 If it has not been previously reported, create a new JIRA. Please try to provide
 sufficient information for someone else to reproduce the issue. One of the
-project's maintainers should respond to your issue within 24 hours. If not,
+project's maintainers should respond to your issue within few days. If not,
 please bump the issue with a comment and request that it be reviewed.
 
-## Submitting your fix
+### Submitting your fix
 
 If you just submitted a JIRA for a bug you've discovered, and would like to
 provide a fix, we would welcome that gladly! Please assign the JIRA issue to
 yourself, then you can submit a change request (CR).
 
-**NOTE:** If you need help with submitting your first CR, we have created a
-brief [tutorial](submit-changes.md) for you.
+For your first change request, follow the [Gerrit submission steps](work-with-gerrit.md#submit-a-new-change).
 
-## Fixing issues and working stories
+### Fixing issues and working stories
 
 Review the [open issue list](https://jira.automotivelinux.org/issues/?filter=-5)
 and find something that interests you. It is wise to start with something
@@ -52,7 +47,7 @@ and rescind the assignment if you cannot finish in a reasonable time, or add a
 comment saying that you are still actively working the issue if you need a
 little more time.
 
-## Reviewing submitted Change Requests (CRs)
+### Reviewing submitted Change Requests (CRs)
 
 Another way to contribute and learn about Automotive Grade Linux is to help the
 maintainers with the review of the CRs that are open. Indeed maintainers have
@@ -65,10 +60,11 @@ like "I tried it on system X and it works" or possibly "I got an error on system
 X: xxx " will help the maintainers in their evaluation. As a result, maintainers
 will be able to process CRs faster and everybody will gain from it.
 
-Just browse through the [open CRs on
-Gerrit](https://gerrit.automotivelinux.org/gerrit/q/status:open) to get started.
+Just browse through the
+[open CRs on Gerrit](https://gerrit.automotivelinux.org/gerrit/q/status:open)
+to get started.
 
-## Making Feature/Enhancement Proposals
+### Making Feature/Enhancement Proposals
 
 Review [JIRA](https://jira.automotivelinux.org/) to be sure that there isn't
 already an open (or recently closed) proposal for the same function. If there
@@ -82,7 +78,8 @@ feature be implemented. Once the JIRA issue is created, and the "one pager"
 either attached, inlined in the description field, or a link to a publicly
 accessible document is added to the description, send an introductory email to
 the [agl-dev community](mailto:agl-dev-community@lists.automotivelinux.org)
-mailing list linking the JIRA issue, and soliciting feedback.
+mailing list and [AGL Discord](https://discord.gg/bj9NMjxJUw) weekly-dev-call
+channel with linking the JIRA issue, and soliciting feedback.
 
 Discussion of the proposed feature should be conducted in the JIRA issue itself,
 so that we have a consistent pattern within our community as to where to find
@@ -92,12 +89,11 @@ Getting the support of three or more of the AGL maintainers for the new feature
 will greatly enhance the probability that the feature's related CRs will be
 merged.
 
-## What makes a good change request?
+### What makes a good change request?
 
--  One change at a time. Not five, not three, not ten. One and only one. Why?
-   Because it limits the blast area of the change. If we have a regression, it
-   is much easier to identify the culprit commit than if we have some composite
-   change that impacts more of the code.
+-  Keep each commit focused on one change. For example, use separate commits
+   for a whitespace cleanup, a function rename, and a change in behavior.
+   This makes it easier to identify which commit introduced a regression.
 
 -  Include a link to the JIRA story for the change. Why? Because a) we want to
    track our velocity to better judge what we think we can deliver and when and
@@ -133,26 +129,16 @@ merged.
    subsequent requests may be held up because of review comments in the
    preceding requests.
 
--  Write a meaningful commit message. Include a meaningful 50 (or less)
-   character title, followed by a blank line, followed by a more comprehensive
-   description of the change. Each change MUST include the JIRA identifier
-   corresponding to the change (e.g. [SPEC-1234]). This can be in the title but
-   should also be in the body of the commit message. See the [complete
-   requirements](submit-changes.md) for an acceptable change request.
-
-   **NOTE:** That Gerrit will automatically create a hyperlink to the JIRA item.
-
-   ```sh
-   Bug-AGL: [SPEC-<JIRA-ID>] ....
-
-   Fix [SPEC-<JIRA-ID>] ....
-   ```
+-  Before submitting, check that the commit message explains the reason for
+   the change and links to the correct Jira issue. See the
+   [commit message format](code-guidelines.md#commit-message-format) for
+   the length limits and a complete example.
 
 Finally, be responsive. Don't let a change request fester with review comments
 such that it gets to a point that it requires a rebase. It only further delays
 getting it merged and adds more work for you - to remediate the merge conflicts.
 
-## Legal stuff
+### Legal stuff
 
 We have tried to make it as easy as possible to make contributions. This applies
 to how we handle the legal aspects of contribution.

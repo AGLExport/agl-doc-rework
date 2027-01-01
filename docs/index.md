@@ -35,4 +35,4 @@ If you find any errors or inaccuracies in the documentation, please file a Jira 
     - [Local preview](guides/local-preview/index.md)
         - [Set up Python](guides/local-preview/setup.md)
         - [Run the preview server](guides/local-preview/serve.md)
-- [How to add a documentation page](contributing.md)
+- [How to contribute to the documentation](community-standard/contributing/index.md#improve-the-documentation)
