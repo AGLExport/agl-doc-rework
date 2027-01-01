@@ -6,6 +6,34 @@ The site uses Material for MkDocs. Define navigation and H1 and H2 headings in `
 MkDocs loads navigation through `hooks/site.py`. Configure
 styles in `docs/assets/stylesheets/extra.css`, and the banner in `overrides/main.html`.
 
+## Writing principles
+
+Help readers understand what AGL does, how it works, and how to apply it
+in their own development or contributions. Use these principles whenever
+you write, edit, or review documentation.
+
+1. **Start with the reader's goal.** Explain what the reader can accomplish
+   and why it matters. In a procedure, show what to do next and how to
+   verify the result.
+2. **Explain roles and relationships.** Describe what each component does
+   and how it interacts with others. Clarify terms that have different
+   meanings in vehicle architecture and software implementation.
+3. **Make the scope clear.** Distinguish general design principles, AGL
+   implementations, and product examples. Label partial lists as examples.
+   State whether a capability is available today, a project goal, or a plan.
+4. **Check claims against evidence.** Verify technical details and procedures
+   against authoritative sources and actual practice. Distinguish requirements
+   from recommendations and options. Qualify claims you cannot verify.
+5. **Use clear, concise English.** Choose precise terms for the context.
+   Illustrate abstract ideas with concrete examples. Keep diagrams and tables
+   consistent with the relationships described in the text.
+6. **Keep information easy to find and maintain.** Explain each rule or
+   procedure in one place and link to it where needed. Repeat information
+   when it helps readers act on the spot, as in a checklist. Keep copies in sync.
+
+Before finishing, ask whether readers can tell what applies to their situation
+and decide what to do next.
+
 ## Preview locally
 
 From the repository root, use Python 3.12 to create a virtual environment.

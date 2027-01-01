@@ -1,5 +1,11 @@
 # Repository Guidelines
 
+## Writing Principles
+
+For every documentation task, read the [Writing principles](README.md#writing-principles)
+before drafting, editing, or reviewing content. Apply all six principles and
+check the result against the reader's goal before finishing.
+
 ## Documentation Language
 
 All documentation must be written in English. This requirement applies to the README, published pages, page titles, navigation links, image captions, alternative text, diagram labels, and examples. Keep the site language set to `en` in `mkdocs.yml`.
