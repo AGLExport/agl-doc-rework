@@ -14,6 +14,9 @@ follow the [Gerrit workflow](work-with-gerrit.md#submit-a-new-change).
 #### Commit message format
 
 - Write a descriptive subject line of 72 characters or fewer.
+  When changing a Yocto recipe, start the subject line with the name of
+  the layer you are modifying, followed by a colon and a space. For example,
+  `meta-agl-demo: Add a dependency to the IVI demo image recipe`.
 - Leave a blank line before the body. Explain what changed, why you chose
   that approach, and how you verified it. List the tests you ran.
 - Wrap the body at 72 characters and keep each line under 80 characters.
