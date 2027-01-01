@@ -24,7 +24,8 @@ nav:
           - guides/local-preview/index.md
           - Set up Python: guides/local-preview/setup.md
           - Run the preview server: guides/local-preview/serve.md
-  - Contributor guide: contributing.md
+  - Community standard:
+      - community-standard/index.md
 
 # List H1 and H2 headings in document order. H3 through H6 are unrestricted.
 headings:
