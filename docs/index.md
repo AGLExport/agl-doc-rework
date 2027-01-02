@@ -23,7 +23,7 @@ If you find any errors or inaccuracies in the documentation, please file a Jira 
       Standalone AGL-based systems such as IVI (In-Vehicle Infotainment) systems, instrument clusters, and other vehicle systems.  
       ![AGL IVI Logo](common/image/agl-ivi.png){ width="100" }  ![AGL IC Logo](common/image/agl-ic.png){ width="100" }
 
-        - [Build AGL Distribution](vehicle-controller/distributed/agl-distribution/build/index.md) to build and run an IVI or instrument cluster demo.
+        - [Build AGL Distribution](vehicle-controller/distributed/agl-distribution/build/index.md) to build a demo image for your target.
 
     - **[Small Integrated System](vehicle-controller/small-integrated/index.md)**  
       An AGL base platform for small-scale integrated systems such as cockpit domain controllers.  

@@ -4,24 +4,26 @@
 
 ## AGL distribution assets
 
+After choosing a demo, follow [Build AGL Distribution](build/index.md) to build an image for your target.
+
 The AGL distribution provides three profiles:
 
 - **In-Vehicle Infotainment (IVI):** A software platform for in-vehicle infotainment systems.
 - **Instrument Cluster (IC):** A software platform for the graphical display portion of instrument cluster systems.
 - **Gateway (GW):** A software platform that makes vehicle signals available to applications on other controllers.
 
-They are built based on either an experimental design approach or a near-production design approach.
-
-| Profile | Design approach | Name | Overview |
+| Name | Image name | Arch. Type | Overview |
 | --- | --- | --- | --- |
-| IVI | near-production | Flutter based IVI demo | AGL IVI with a Flutter-based application runtime environment. |
-| IVI | near-production | Qt6 based IVI demo | AGL IVI with a Qt 6-based application runtime environment. |
-| IVI | experimental | Momi IVI demo | AGL demo software for use as a guest in an integrated system. |
-| IC | experimental | Flutter based IC demo | AGL Flutter IC demo built on the AGL IVI software stack using Flutter. |
-| IC | near-production | Qt based IC demo | AGL IC demo built on the AGL IC software stack using Qt. |
-| IC | experimental | Slint based IC demo | AGL IC demo built using Slint with a Rust runtime on an experimental basis. |
-| GW | experimental | Gateway demo | Shared vehicle signals for IVI and instrument cluster applications. |
+| Flutter based IVI demo | `agl-ivi-demo-flutter` | [Basic](architecture.md#basic-architecture) | AGL IVI with a Flutter-based application runtime environment. |
+| Qt6 based IVI demo | `agl-ivi-demo-qt` | [Basic](architecture.md#basic-architecture) | AGL IVI with a Qt 6-based application runtime environment. |
+| Momi IVI demo | - | [Lean](architecture.md#lean-architecture) | AGL demo software for use as a guest in an integrated system. |
+| Flutter based IC demo | `agl-cluster-demo-flutter` | [Basic](architecture.md#basic-architecture) | AGL Flutter IC demo built on the AGL IVI software stack using Flutter. |
+| Qt based IC demo | `agl-instrument-cluster-standalone-demo` | [Lean](architecture.md#lean-architecture) | AGL IC demo built on the AGL IC software stack using Qt. |
+| Slint based IC demo | `agl-instrument-cluster-standalone-demo-slint` | [Lean](architecture.md#lean-architecture) | AGL IC demo built using Slint with a Rust runtime on an experimental basis. |
+| Gateway demo | `agl-gateway-demo` | [Basic](architecture.md#basic-architecture) | Shared vehicle signals for IVI and instrument cluster applications. |
 
+The image name is the BitBake build target. Momi IVI runs as a guest in the
+container demo.
 
 ### In-Vehicle Infotainment (IVI)
 

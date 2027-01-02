@@ -15,6 +15,9 @@ nav:
               - vehicle-controller/distributed/agl-distribution/demo-catalog.md
               - Build AGL Distribution:
                   - vehicle-controller/distributed/agl-distribution/build/index.md
+                  - common/prepare-your-build-environment.md
+                  - common/download-agl-source-code.md
+                  - vehicle-controller/distributed/agl-distribution/build/initializing-your-build-environment.md
                   - Basic AGL system:
                       - vehicle-controller/distributed/agl-distribution/build/basic/index.md
                       - vehicle-controller/distributed/agl-distribution/build/basic/setup.md
@@ -78,7 +81,13 @@ headings:
     - "## AGL distribution assets"
   vehicle-controller/distributed/agl-distribution/build/index.md:
     - "# Build AGL Distribution"
-    - "## Basic AGL system"
+    - "## Build workflow"
+  common/prepare-your-build-environment.md:
+    - "## Prepare the build environment"
+  common/download-agl-source-code.md:
+    - "## Download the AGL source code"
+  vehicle-controller/distributed/agl-distribution/build/initializing-your-build-environment.md:
+    - "## Initialize the build environment"
   vehicle-controller/distributed/agl-distribution/build/basic/index.md:
     - "# Basic AGL system"
   vehicle-controller/distributed/agl-distribution/build/basic/setup.md:

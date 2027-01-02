@@ -79,7 +79,15 @@ def validate(root):
     docs = root / "docs"
     actual = {p.relative_to(docs).as_posix() for p in docs.rglob("*")
               if p.is_file() and p.suffix.lower() in {".md", ".markdown", ".mkd", ".mkdn", ".mdown"}}
-    for path in sorted(actual | counts.keys() | expected.keys()):
+    includes = spec.get("includes", [])
+    if not isinstance(includes, list) or not all(isinstance(p, str) for p in includes):
+        raise ValueError("structure.yml: includes must be a list of Markdown paths")
+    for path in includes:
+        if path not in actual:
+            errors.append(f"docs/{path}: included file missing")
+        if path in counts or path in expected:
+            errors.append(f"{path}: included fragments cannot be standalone pages")
+    for path in sorted((actual - set(includes)) | counts.keys() | expected.keys()):
         if counts[path] != 1:
             errors.append(f"{path}: expected one nav entry, found {counts[path]}")
         if path not in actual:

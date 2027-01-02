@@ -42,7 +42,10 @@
 .md-content__inner.md-typeset h2 { font-size: 1.953125em; }
 .md-content__inner.md-typeset h3 { font-size: 1.5625em; }
 .md-content__inner.md-typeset h4 { font-size: 1.25em; }
-.md-content__inner.md-typeset h5 { font-size: 1em; }
+.md-content__inner.md-typeset h5 {
+  font-size: 1em;
+  text-transform: none;
+}
 /* Keep linked figures close to their numbered captions. */
 .md-typeset p:has(> a:only-child > img):has(+ p > strong:first-child + em) {
   margin-bottom: 0;

@@ -13,4 +13,4 @@ Build an IVI-family Flutter or Qt demo, including the IVI-derived Flutter Cluste
 2. [Build target image](image/index.md): choose the actual recipe and inspect its artifacts.
 3. [Deploy to board](deploy.md): write or launch the image and check runtime behavior.
 
-Review the [Basic demo system](../../index.md#agl-distribution-assets) and [Basic architecture](../../architecture.md#basic-architecture) first. Use a separate build directory when changing machine or profile features. See [Supported hardware](https://docs.automotivelinux.org/en/master/02_Hardware_Support/01_Supported_Hardware_Overview/) for additional target requirements.
+Review the [Basic demo system](../../index.md#agl-distribution-assets) and [Basic architecture](../../architecture.md#basic-architecture) first. Use a separate build directory when changing machine or profile features. Check the board support package (BSP) for target-specific requirements.

@@ -51,7 +51,7 @@ on Groups.io.
   for an existing report. If you find none, open an issue in the AGL
   Development (SPEC) project and include steps to reproduce the problem.
 - **Contribute code or documentation**  
-  Get a [Linux Foundation ID](https://docs.automotivelinux.org/en/master/07_How_To_Contribute/01_Getting_Linux_Foundation_account/)
+  Get a [Linux Foundation ID](../community-standard/contributing/make-account.md#creating-linux-foundation-id)
   and submit your changes for review through [Gerrit](https://gerrit.automotivelinux.org/).
 
 ### Recurring Meetings
@@ -95,7 +95,7 @@ AGL uses variety of Platforms for different purposes.
 
 - [Jira](https://jira.automotivelinux.org/) for issue tracking.
 
-- [Docs](https://docs.automotivelinux.org/) for AGL documentation.
+- [Docs](../index.md) for AGL documentation.
 
 - [Confluence](https://confluence.automotivelinux.org) for AGL design work.
 

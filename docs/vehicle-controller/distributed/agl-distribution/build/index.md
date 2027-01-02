@@ -1,20 +1,56 @@
 # Build AGL Distribution
 
-Use this guide to build an AGL demo image from source, deploy it to a
-board or virtual machine, and verify that the selected interface starts.
-The current instructions cover Flutter IVI, Qt IVI, and the IVI-based
-Flutter instrument cluster.
+Choose a demo from the [Demo Catalog](../demo-catalog.md) and decide where to
+run it. This guide explains how to build an AGL image from source for a
+physical board or a virtual machine in QEMU.
 
-## Basic AGL system
+## Build workflow
 
-Start with the [Basic AGL system](basic/index.md) overview to choose a
-demo and understand the build sequence.
+**Figure 1** shows the five steps from preparing your PC to building an
+image for your target. The following sections explain each step in order.
 
-1. [Set up the build environment](basic/setup.md) to prepare the host,
-   download the source, and initialize a build directory for your target.
-2. [Build the target image](basic/image/index.md) with BitBake and identify
-   the output files for your machine. The [IVI build reference](basic/reference/ivi/index.md)
-   lists the recipe and build command for each of the three demos.
-3. [Deploy and verify the image](basic/deploy.md) on your board or in QEMU.
-   Confirm that the homescreen or cluster dashboard appears and save the
-   build details and boot logs.
+![Five steps for building AGL, with separate paths for QEMU and hardware targets](image/agl-build-workflow.svg){ width="800" }
+
+**Figure 1.** *AGL build workflow.*
+
+### 1. Prepare the build environment
+
+Follow [Prepare the build environment](../../../../common/prepare-your-build-environment.md)
+to check your PC's specifications and available disk space, install the
+required packages, and verify the build tools.
+
+### 2. Download the AGL source code
+
+Follow [Download the AGL source code](../../../../common/download-agl-source-code.md)
+to choose a branch, initialize the manifest, and download the source with Repo.
+
+### 3. Initialize the build environment
+
+Follow [Initialize the build environment](initializing-your-build-environment.md)
+to configure `aglsetup.sh` for Sparrow Hawk, QEMU x86-64, or Raspberry Pi 5.
+
+- [Basic](initializing-your-build-environment.md#examples-of-basic-architecture) for Flutter IVI,
+  Qt IVI, or the IVI-based Flutter instrument cluster.
+- [Lean](initializing-your-build-environment.md#examples-of-lean-architecture) for a standalone
+  Qt or Slint instrument cluster.
+
+### 4. Optimize the build for your PC
+
+Review the [build configuration options](https://docs.yoctoproject.org/6.0/dev-manual/speeding-up-build.html)
+before running BitBake. Adjust the number of parallel tasks to suit the CPU
+and memory available on your PC.
+
+### 5. Build the image
+
+Run BitBake in the initialized shell with the image target for your demo.
+For example, to build the Flutter IVI demo, run
+
+```sh
+bitbake agl-ivi-demo-flutter
+```
+
+For Flutter IVI, Qt IVI, and the Flutter instrument cluster, the
+[IVI build reference](basic/reference/ivi/index.md) lists the targets.
+The [image build guide](basic/image/index.md) explains how to find
+the output files. Then [deploy and verify the image](basic/deploy.md)
+on your board or in QEMU.

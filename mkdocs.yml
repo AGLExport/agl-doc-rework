@@ -52,6 +52,8 @@ markdown_extensions:
     anchor_linenums: true
 - pymdownx.superfences
 - pymdownx.details
+- pymdownx.tilde:
+    subscript: false
 - pymdownx.tasklist:
     custom_checkbox: true
 validation:
